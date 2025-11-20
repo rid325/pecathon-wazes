@@ -1,0 +1,141 @@
+PDF Analysis Results
+================================================================================
+File: C:\Users\Rydam\Desktop\test 1\DOC-3.pdf
+================================================================================
+
+Using PyMuPDF for text extraction + OpenCV for layout detection
+
+Total pages: 1
+
+===== PAGE 1 =====
+Detected figure with confidence 0.700
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 1
+
+  Segment 1:
+    Color: Purple (#783cb4)
+    Percentage: 98.2%
+    Pixels: 13034
+
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 10
+
+  Segment 1:
+    Color: Purple (#783cb4)
+    Percentage: 26.8%
+    Pixels: 8219
+
+  Segment 2:
+    Color: Mixed (#5ab4b4)
+    Percentage: 14.0%
+    Pixels: 4290
+
+  Segment 3:
+    Color: Gray (#96d2d2)
+    Percentage: 8.5%
+    Pixels: 2610
+
+  Segment 4:
+    Color: Gray (#78d2d2)
+    Percentage: 8.1%
+    Pixels: 2493
+
+  Segment 5:
+    Color: Mixed (#3cb4b4)
+    Percentage: 4.3%
+    Pixels: 1319
+
+  Segment 6:
+    Color: Gray (#b4d2d2)
+    Percentage: 3.4%
+    Pixels: 1036
+
+  Segment 7:
+    Color: Mixed (#5ad2b4)
+    Percentage: 2.6%
+    Pixels: 783
+
+  Segment 8:
+    Color: Gray (#78d2b4)
+    Percentage: 2.3%
+    Pixels: 709
+
+  Segment 9:
+    Color: Gray (#78b4b4)
+    Percentage: 2.0%
+    Pixels: 613
+
+  Segment 10:
+    Color: Gray (#78b4d2)
+    Percentage: 1.9%
+    Pixels: 572
+
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 10
+
+  Segment 1:
+    Color: Mixed (#5ab4b4)
+    Percentage: 17.3%
+    Pixels: 5176
+
+  Segment 2:
+    Color: Gray (#78d2d2)
+    Percentage: 10.5%
+    Pixels: 3162
+
+  Segment 3:
+    Color: Gray (#96d2d2)
+    Percentage: 9.5%
+    Pixels: 2835
+
+  Segment 4:
+    Color: Mixed (#3cb4b4)
+    Percentage: 7.8%
+    Pixels: 2349
+
+  Segment 5:
+    Color: Gray (#b4d2d2)
+    Percentage: 4.2%
+    Pixels: 1266
+
+  Segment 6:
+    Color: Gray (#78d2b4)
+    Percentage: 4.0%
+    Pixels: 1207
+
+  Segment 7:
+    Color: Mixed (#3c9696)
+    Percentage: 4.0%
+    Pixels: 1199
+
+  Segment 8:
+    Color: Mixed (#5ad2b4)
+    Percentage: 3.4%
+    Pixels: 1018
+
+  Segment 9:
+    Color: Purple (#783cb4)
+    Percentage: 3.3%
+    Pixels: 978
+
+  Segment 10:
+    Color: Gray (#78b4d2)
+    Percentage: 2.8%
+    Pixels: 840
+
+
+Page Summary:
+- figure → figure
+- figure → pie_chart
+- figure → pie_chart
+- figure → pie_chart
+

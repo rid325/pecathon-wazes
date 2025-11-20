@@ -1,0 +1,3805 @@
+PDF Analysis Results
+================================================================================
+File: C:\Users\Rydam\Desktop\test 1\DOC-1.pdf
+================================================================================
+
+Using PyMuPDF for text extraction + OpenCV for layout detection
+
+Total pages: 43
+
+===== PAGE 1 =====
+Detected text with confidence 1.000
+  Text: c
+Detected text with confidence 1.000
+  Text: Student Toolkit 6
+Detected text with confidence 1.000
+  Text: more charts, graphs and tables
+Detected figure with confidence 0.700
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 1
+
+  Segment 1:
+    Color: Mixed (#0078b4)
+    Percentage: 98.6%
+    Pixels: 4603
+
+  Labels: Student, Toolkit, more charts,, graphs and, tables
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 1
+
+  Segment 1:
+    Color: Mixed (#0078b4)
+    Percentage: 98.6%
+    Pixels: 4603
+
+  Labels: Student, Toolkit, more charts,, graphs and, tables
+
+Page Summary:
+- text
+- text
+- text
+- figure → pie_chart
+- figure → pie_chart
+- figure → pie_chart
+
+Detected 3 text region(s)
+Text content preview:
+  1. c
+  2. Student Toolkit 6
+  3. more charts, graphs and tables
+
+===== PAGE 2 =====
+Detected text with confidence 1.000
+  Text: This publication has been written by Kathleen Gilmartin and Karen Rex and produced by the Student Services Communications Team on behalf of the Open University Centre for Educational Guidance and Student Support.
+Detected text with confidence 1.000
+  Text: The Open University Walton Hall Milton Keynes MK7 6AA
+Detected text with confidence 1.000
+  Text: First published 2000
+Detected text with confidence 1.000
+  Text: Copyright © 2000 The Open University
+Detected text with confidence 1.000
+  Text: All rights reserved. No part of this publication may be reproduced, stored in a retrieval system, transmitted or utilized in any form or by any means, electronic, mechanical, photocopying, recording or otherwise, without written permission from the publisher or a licence from the Copyright Licensing Agency Ltd. Details of such licences (for reprographic reproduction may be obtained from the Copyright Licensing Agency Ltd of 90 Tottenham Court Road, London W1P 0LP.
+Detected text with confidence 1.000
+  Text: Edited, designed and typeset by The Open University.
+Detected text with confidence 1.000
+  Text: Printed in the UK by Charlesworth & Co Ltd, Huddersfield
+Detected text with confidence 1.000
+  Text: SUP 58157 2
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 2
+
+  Segment 1:
+    Color: Mixed (#0078b4)
+    Percentage: 93.8%
+    Pixels: 142904
+
+  Segment 2:
+    Color: Gray (#78b4d2)
+    Percentage: 1.1%
+    Pixels: 1635
+
+  Labels: This publication has been written by Kathleen, Gilmartin and Karen Rex and produced by the Student, Services Communications Team on behalf of the Open, University Centre for Educational Guidance and, Student Support., The Open University, Walton Hall, Milton Keynes, MK7 6AA, First published 2000, Copyright © 2000 The Open University, All rights reserved. No part of this publication may be, reproduced, stored in a retrieval system, transmitted, or utilized in any form or by any means, electronic,, mechanical, photocopying, recording or otherwise,, without written permission from the publisher or a, licence from the Copyright Licensing Agency Ltd., Details of such licences (for reprographic reproduction, may be obtained from the Copyright Licensing Agency, Ltd of 90 Tottenham Court Road, London W1P 0LP., Edited, designed and typeset by The Open University., Printed in the UK by Charlesworth & Co Ltd,, Huddersfield, SUP 58157 2
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- figure → pie_chart
+
+Detected 8 text region(s)
+Text content preview:
+  1. This publication has been written by Kathleen Gilmartin and Karen Rex and produced by the Student Services Communications Team on behalf of the Open University Centre for Educational Guidance and Student Support.
+  2. The Open University Walton Hall Milton Keynes MK7 6AA
+  3. First published 2000
+  4. Copyright © 2000 The Open University
+  5. All rights reserved. No part of this publication may be reproduced, stored in a retrieval system, transmitted or utilized in any form or by any means, electronic, mechanical, photocopying, recording or otherwise, without written permission from the publisher or a licence from the Copyright Licensing Agency Ltd. Details of such licences (for reprographic reproduction may be obtained from the Copyright Licensing Agency Ltd of 90 Tottenham Court Road, London W1P 0LP.
+  6. Edited, designed and typeset by The Open University.
+  7. Printed in the UK by Charlesworth & Co Ltd, Huddersfield
+  8. SUP 58157 2
+
+===== PAGE 3 =====
+Detected text with confidence 1.000
+  Text: 1
+Detected text with confidence 1.000
+  Text: c
+Detected text with confidence 1.000
+  Text: Student Toolkit 6
+Detected text with confidence 1.000
+  Text: Kathleen Gilmartin and Karen Rex
+Detected text with confidence 1.000
+  Text: more charts, graphs and tables
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 1
+
+  Segment 1:
+    Color: Black (#1e1e1e)
+    Percentage: 95.9%
+    Pixels: 1626
+
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 1
+
+  Segment 1:
+    Color: Black (#1e1e1e)
+    Percentage: 96.0%
+    Pixels: 1691
+
+  Labels: Student, Toolkit, Kathleen Gilmartin, and Karen Rex, more charts,, graphs and, tables
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- figure → pie_chart
+- figure → pie_chart
+
+Detected 5 text region(s)
+Text content preview:
+  1. 1
+  2. c
+  3. Student Toolkit 6
+  4. Kathleen Gilmartin and Karen Rex
+  5. more charts, graphs and tables
+
+===== PAGE 4 =====
+Detected text with confidence 1.000
+  Text: 2
+Detected text with confidence 1.000
+  Text: Contents
+Detected text with confidence 1.000
+  Text: CONTENTS
+Detected text with confidence 1.000
+  Text: 1 Introduction 3
+Detected text with confidence 1.000
+  Text: 2 Reflection on mathematics 4
+Detected text with confidence 1.000
+  Text: 3 Tables 7
+Detected text with confidence 1.000
+  Text: 4 Line graphs 10
+Detected text with confidence 1.000
+  Text: 5 Bar charts and histograms 13
+Detected text with confidence 1.000
+  Text: 6 Pie charts 22
+Detected text with confidence 1.000
+  Text: 7 Analysis 26
+Detected text with confidence 1.000
+  Text: 8 Technical glossary 32
+Detected text with confidence 1.000
+  Text: 9 Further reading and sources of help 33
+Detected text with confidence 1.000
+  Text: 10 Discussions to activities 35
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 13 text region(s)
+Text content preview:
+  1. 2
+  2. Contents
+  3. CONTENTS
+  4. 1 Introduction 3
+  5. 2 Reflection on mathematics 4
+  6. 3 Tables 7
+  7. 4 Line graphs 10
+  8. 5 Bar charts and histograms 13
+  9. 6 Pie charts 22
+  10. 7 Analysis 26
+  ... and 3 more
+
+===== PAGE 5 =====
+Detected text with confidence 1.000
+  Text: 3
+Detected text with confidence 1.000
+  Text: 1 Introduction
+Detected text with confidence 1.000
+  Text: Do you sometimes feel confused about how to create a chart, graph or table?
+Detected text with confidence 1.000
+  Text: Are you not always sure which of these to choose to illustrate your set of data?
+Detected text with confidence 1.000
+  Text: Why do we produce charts, graphs and tables anyway?
+Detected text with confidence 1.000
+  Text: Spend a few minutes writing down what you think are the reasons why we choose to present data in this way before you read on.
+Detected text with confidence 1.000
+  Text: One student has said:
+Detected text with confidence 1.000
+  Text: If an exam or assessment question asks me to draw a chart or a graph, my heart sinks. I don’t like tackling tables either. I only ever draw a graph if I absolutely have to.
+Detected text with confidence 1.000
+  Text: This booklet assumes that you have some experience in drawing conclusions from tables and graphs, understanding basic statistics and answering questions associated with charts, graphs and tables. The basics are covered in Student Toolkit 3  Working with Charts, Graphs and Tables  but it is not essential to have read it before you start this booklet. Both booklets are in the Student Toolkit series, and there are others that can help you with use of English, essay writing, revision and exams, reading and note taking, and other study skills. Your Regional Student Services will be able to tell you which would be appropriate to your needs.
+Detected text with confidence 1.000
+  Text: On any one day, if you look at a selection of newspaper or magazine articles, you will find that a number of them include a chart, graph or table. This is because a chart, graph or table is a way of making some information that the author wishes to convey to the reader more obvious. Charts and graphs are generally used to help illustrate the point that the article is trying to make, whereas a table is a useful way of presenting a lot of data in a clear and organized manner. All three can provide a summary of the situation under discussion so that even if the person looking at the article doesn’t actually read all of it they can still get a feel for the argument that the author is presenting.
+Detected text with confidence 1.000
+  Text: As an Open University student, the number of charts, graphs and tables that you will be asked to create will depend on your course. Many courses do not require you to do this at all, but others will expect you to be able to produce a chart, graph or table if necessary. Some courses with little mathematical, scientific or technical content still require you to analyse data presented in one or other of these forms and draw conclusions from them. This booklet is primarily aimed at those who are not confident about their ability to do these tasks and who wish to develop these skills.
+Detected text with confidence 1.000
+  Text: This is a practical booklet. Section 2 first asks you to reflect on why you decided to request this booklet and what you hope to gain from it. The section then explores what your current course expects in the way of numerical work. Sections 3–6 respectively look at creating tables, line graphs, bar charts and histograms, and pie charts. Section 7 is on analysing data. There is a technical glossary, and also some suggestions for further sources of help.
+Detected text with confidence 1.000
+  Text: We expect you to be an active learner and, as with your course material, we suggest that you work through this booklet with a pen and paper handy so that you can do the activities as you go. You will be able to see where we ask you to do some work by the pencil symbol in the margin.
+Detected text with confidence 1.000
+  Text: We anticipate that after you have worked through this booklet you will feel more confident about your abilities to produce charts, graphs and tables and to analyse data. Remember, though, that things do not happen instantly and that, as with any skill, it often takes time and practice to master it completely. If this booklet gives you a better understanding of how to present data, then it will have achieved its aim.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 14 text region(s)
+Text content preview:
+  1. 3
+  2. 1 Introduction
+  3. Do you sometimes feel confused about how to create a chart, graph or table?
+  4. Are you not always sure which of these to choose to illustrate your set of data?
+  5. Why do we produce charts, graphs and tables anyway?
+  6. Spend a few minutes writing down what you think are the reasons why we choose to present data in this way before you read on.
+  7. One student has said:
+  8. If an exam or assessment question asks me to draw a chart or a graph, my heart sinks. I don’t like tackling tables either. I only ever draw a graph if I absolutely have to.
+  9. This booklet assumes that you have some experience in drawing conclusions from tables and graphs, understanding basic statistics and answering questions associated with charts, graphs and tables. The basics are covered in Student Toolkit 3  Working with Charts, Graphs and Tables  but it is not essential to have read it before you start this booklet. Both booklets are in the Student Toolkit series, and there are others that can help you with use of English, essay writing, revision and exams, reading and note taking, and other study skills. Your Regional Student Services will be able to tell you which would be appropriate to your needs.
+  10. On any one day, if you look at a selection of newspaper or magazine articles, you will find that a number of them include a chart, graph or table. This is because a chart, graph or table is a way of making some information that the author wishes to convey to the reader more obvious. Charts and graphs are generally used to help illustrate the point that the article is trying to make, whereas a table is a useful way of presenting a lot of data in a clear and organized manner. All three can provide a summary of the situation under discussion so that even if the person looking at the article doesn’t actually read all of it they can still get a feel for the argument that the author is presenting.
+  ... and 4 more
+
+===== PAGE 6 =====
+Detected text with confidence 1.000
+  Text: 4
+Detected text with confidence 1.000
+  Text: 2 Reflection on mathematics
+Detected text with confidence 1.000
+  Text: You will have decided to ask for this toolkit for your own reasons. We imagine that a common reason students will ask for this toolkit is a lack of confidence in their numerical work. However, we do not want to take this for granted. We have written this section to help you to look at  your  reasons, so that you can make plans to improve on one or more areas of mathematics and consider how you can work on the areas that you need to.
+Detected text with confidence 1.000
+  Text: ACTIVITY 1
+Detected text with confidence 1.000
+  Text: Before you start to work through the booklet itself, spend a few minutes thinking about why you felt that this toolkit would be helpful. In particular, answer the following questions.
+Detected text with confidence 1.000
+  Text: I What made me decide to look for help?
+Detected text with confidence 1.000
+  Text: I Why did it sound as if it would be useful?
+Detected text with confidence 1.000
+  Text: I What do I hope to gain by using this toolkit?
+Detected text with confidence 1.000
+  Text: Don’t spend too long on answering these questions. We suggest that you write down your answers before you look at our suggestions, and keep your answers to return to later, after you have done some work on the toolkit. Brief notes are enough. It should take you no more than 15–20 minutes  at most .
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: The ideas below may be similar to yours or you may find them useful to add to your own. Your answers may be completely different, of course, and we are not suggesting that these are the ‘right’ ones – but we hope that they might act as a trigger for you to think about other things.
+Detected text with confidence 1.000
+  Text: I What made me decide to look for help?
+Detected text with confidence 1.000
+  Text: There are, of course, many reasons why students decide to look for help. It depends on your ability and confidence in numerical work. We have spoken to other students and asked them this question, and some of their responses are given below.
+Detected text with confidence 1.000
+  Text: I am constantly worried about the use of maths – I always presume that I will get simple problems wrong if numbers are involved.
+Detected text with confidence 1.000
+  Text: I am aware that presumed difficulties with maths prevent me from attempting certain aspects of the course. Basic skills could help my confidence, though I feel it may be too late to start.
+Detected text with confidence 1.000
+  Text: I am aware of an in-built resistance to doing anything involving figures!
+Detected text with confidence 1.000
+  Text: I Why did it sound as if it would be useful?
+Detected text with confidence 1.000
+  Text: This may be more difficult to answer. It may be that you have read Student Toolkit 3 Working with charts, graphs and tables  and found it helpful. It may be that you feel that you understand a little about analysing and presenting data, but you are concerned that this may not be enough for your course.
+Detected text with confidence 1.000
+  Text: You may feel that you need all the help that you can get and simply hope that this will be useful in some way that you can’t yet define. We believe that the more you can decide on this sort of question at this stage, the more likely you will be to gain from using this toolkit.
+Detected text with confidence 1.000
+  Text: I What do I hope to gain by using this toolkit?
+Detected text with confidence 1.000
+  Text: This depends very much on the reasons why you asked for this toolkit. However, you might have included things like the students quoted below.
+Detected text with confidence 1.000
+  Text: I can’t draw graphs at all and this material looks as if I will need to do this. I want to improve my confidence, and feel that I am doing it right, instead of worrying about it.
+Detected text with confidence 1.000
+  Text: I am not very confident with drawing graphs and pie charts, and I have a presentation to do soon.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 23 text region(s)
+Text content preview:
+  1. 4
+  2. 2 Reflection on mathematics
+  3. You will have decided to ask for this toolkit for your own reasons. We imagine that a common reason students will ask for this toolkit is a lack of confidence in their numerical work. However, we do not want to take this for granted. We have written this section to help you to look at  your  reasons, so that you can make plans to improve on one or more areas of mathematics and consider how you can work on the areas that you need to.
+  4. ACTIVITY 1
+  5. Before you start to work through the booklet itself, spend a few minutes thinking about why you felt that this toolkit would be helpful. In particular, answer the following questions.
+  6. I What made me decide to look for help?
+  7. I Why did it sound as if it would be useful?
+  8. I What do I hope to gain by using this toolkit?
+  9. Don’t spend too long on answering these questions. We suggest that you write down your answers before you look at our suggestions, and keep your answers to return to later, after you have done some work on the toolkit. Brief notes are enough. It should take you no more than 15–20 minutes  at most .
+  10. Discussion
+  ... and 13 more
+
+===== PAGE 7 =====
+Detected text with confidence 1.000
+  Text: 5
+Detected text with confidence 1.000
+  Text: I can handle tables, graphs, and bar charts and analyse them – I am just not interested in producing them. That must go back to early home background, I think. I am coming up to a section of my course where we are doing this, though, and I know that I need to learn.
+Detected text with confidence 1.000
+  Text: I am not very confident with statistics, and I know that I will need this for the next TMA.
+Detected text with confidence 1.000
+  Text: One reason that you are likely to be interested in this toolkit is that you realize your course will require you to carry out some calculations and you don’t feel very confident about this. The next activity asks you to think about the use of mathematics in your current course. If you haven’t started your course yet, skip Activity 2 for the moment and come back to it once you have made a start on your course.
+Detected text with confidence 1.000
+  Text: ACTIVITY 2 (PART 1)
+Detected text with confidence 1.000
+  Text: Courses vary enormously in terms of their mathematical content and in this activity we suggest that you spend some time looking at your own course to gain an idea of the sort of mathematical knowledge needed.
+Detected text with confidence 1.000
+  Text: To begin with, look at a unit or block of your course and try to identify what the outcomes of that part of the course are. Different courses have different layouts: you may find the outcomes at the end of units, or in the Assignment Booklet, the Course Guide or separate block guides. Once you have found the outcomes, decide which of them are to do with mathematical understanding, knowledge or skills. For example: they may say that you will be able to understand a particular concept, that you will be able to read and understand mathematics from tables, or that you will be able produce graphs and/or tables. Now make a list of the mathematics that you are being asked to learn. (You might need to clarify this with your tutor if you aren’t sure about what is required or if numerical work is not mentioned. It may be that the ability to draw charts or graphs is assumed by the Course Team, but your tutor or a Regional Adviser will know this.)
+Detected text with confidence 1.000
+  Text: Next, look at the assessment for that part of the course. It may include a TMA, CMA, an examinable component or a specimen exam paper, depending on what stage you have reached in the course. Identify what specific mathematical understanding, knowledge or skills form part of the assessment. For example, your course may include project work as part of the assessment. This might include some form of quantitative assessment, perhaps presenting figures in charts or graphs once you have collected them.
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: You should now have two lists, one of mathematical topics that are covered in that part of the course, and one of mathematical skills that are assessed. If you aren’t sure about these, then you may need to either look at the block or unit in more detail, or talk to your tutor or other students. You could perhaps check this out through a FirstClass conference, if your course has one.
+Detected text with confidence 1.000
+  Text: ACTIVITY 2 (PART 2)
+Detected text with confidence 1.000
+  Text: Once you have made your lists, you need to decide on priorities. We suggest that you:
+Detected text with confidence 1.000
+  Text: I  decide on the areas that you need to learn
+Detected text with confidence 1.000
+  Text: I  make a list of these areas in order of priority (the areas may be, for example, mathematical concepts that you need to learn because they are needed for the course assessment)
+Detected text with confidence 1.000
+  Text: I  decide to tackle the one that you need to do in the short term as the first priority, then move on to others
+Detected text with confidence 1.000
+  Text: I  check the rest of this toolkit, to see if what you need is covered directly
+Detected text with confidence 1.000
+  Text: I  identify any areas not covered in this toolkit.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 17 text region(s)
+Text content preview:
+  1. 5
+  2. I can handle tables, graphs, and bar charts and analyse them – I am just not interested in producing them. That must go back to early home background, I think. I am coming up to a section of my course where we are doing this, though, and I know that I need to learn.
+  3. I am not very confident with statistics, and I know that I will need this for the next TMA.
+  4. One reason that you are likely to be interested in this toolkit is that you realize your course will require you to carry out some calculations and you don’t feel very confident about this. The next activity asks you to think about the use of mathematics in your current course. If you haven’t started your course yet, skip Activity 2 for the moment and come back to it once you have made a start on your course.
+  5. ACTIVITY 2 (PART 1)
+  6. Courses vary enormously in terms of their mathematical content and in this activity we suggest that you spend some time looking at your own course to gain an idea of the sort of mathematical knowledge needed.
+  7. To begin with, look at a unit or block of your course and try to identify what the outcomes of that part of the course are. Different courses have different layouts: you may find the outcomes at the end of units, or in the Assignment Booklet, the Course Guide or separate block guides. Once you have found the outcomes, decide which of them are to do with mathematical understanding, knowledge or skills. For example: they may say that you will be able to understand a particular concept, that you will be able to read and understand mathematics from tables, or that you will be able produce graphs and/or tables. Now make a list of the mathematics that you are being asked to learn. (You might need to clarify this with your tutor if you aren’t sure about what is required or if numerical work is not mentioned. It may be that the ability to draw charts or graphs is assumed by the Course Team, but your tutor or a Regional Adviser will know this.)
+  8. Next, look at the assessment for that part of the course. It may include a TMA, CMA, an examinable component or a specimen exam paper, depending on what stage you have reached in the course. Identify what specific mathematical understanding, knowledge or skills form part of the assessment. For example, your course may include project work as part of the assessment. This might include some form of quantitative assessment, perhaps presenting figures in charts or graphs once you have collected them.
+  9. Discussion
+  10. You should now have two lists, one of mathematical topics that are covered in that part of the course, and one of mathematical skills that are assessed. If you aren’t sure about these, then you may need to either look at the block or unit in more detail, or talk to your tutor or other students. You could perhaps check this out through a FirstClass conference, if your course has one.
+  ... and 7 more
+
+===== PAGE 8 =====
+Detected text with confidence 1.000
+  Text: 6
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: Once you have made a list of those mathematical aspects that you need to learn and listed them according to priority, don’t be discouraged if there seems to be quite a lot that you need to do. This can be off putting, and you might feel that you want to give up, but by preparing a prioritized list you should be able to see what you need to tackle most urgently, and make a plan for that first. Then you can come back to the rest when you need to.
+Detected text with confidence 1.000
+  Text: This toolkit may directly cover your priority areas. If it does, then we suggest that you turn first to the relevant part or parts in Sections 3–7. If it doesn’t, try the list in Section 9 ‘Further reading and sources of help’.
+Detected text with confidence 1.000
+  Text: What we have asked you to do in this section is to look at your experience of numerical work in the context of your experience as an OU student, as well as in the past. As you can see from the quotes we have given, other people feel unsure about their use of mathematics. But now you are ready to look at the rest of the toolkit and to move on to some practical work on your areas of concern.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+
+Detected 5 text region(s)
+Text content preview:
+  1. 6
+  2. Discussion
+  3. Once you have made a list of those mathematical aspects that you need to learn and listed them according to priority, don’t be discouraged if there seems to be quite a lot that you need to do. This can be off putting, and you might feel that you want to give up, but by preparing a prioritized list you should be able to see what you need to tackle most urgently, and make a plan for that first. Then you can come back to the rest when you need to.
+  4. This toolkit may directly cover your priority areas. If it does, then we suggest that you turn first to the relevant part or parts in Sections 3–7. If it doesn’t, try the list in Section 9 ‘Further reading and sources of help’.
+  5. What we have asked you to do in this section is to look at your experience of numerical work in the context of your experience as an OU student, as well as in the past. As you can see from the quotes we have given, other people feel unsure about their use of mathematics. But now you are ready to look at the rest of the toolkit and to move on to some practical work on your areas of concern.
+
+===== PAGE 9 =====
+Detected text with confidence 1.000
+  Text: 7
+Detected text with confidence 1.000
+  Text: 3 Tables
+Detected text with confidence 1.000
+  Text: What is a table?
+Detected text with confidence 1.000
+  Text: A table should provide a clear summary record of a collection of data. Tables have a number of columns and rows, depending on the amount of data and the detail shown.
+Detected text with confidence 1.000
+  Text: Tables are a very common way of putting information across to people, so common that we probably don’t notice that they are there most of the time. On the other hand, they can look quite formidable when there is a lot of information presented at once, and finding your way around them can be hard. To be easy to read, all tables must have a title and sub-headings. Often, the text around the table will have details of where the information in the table has come from.
+Detected text with confidence 1.000
+  Text: When are tables used?
+Detected text with confidence 1.000
+  Text: Within your course, tables are likely to be used as a particular structured format to summarize numerical information. They tend to be used to present data as a summary and as a starting point for discussion. But someone always prepares tables. So always be aware of where the table that you are looking at has come from. Could the source be trying to tell you something in particular? For example, if a table were summarizing the costs of running a hospital, would you expect figures from the government or the local administrators to be more accurate? Why is that?
+Detected text with confidence 1.000
+  Text: When is a table not a good format to use?
+Detected text with confidence 1.000
+  Text: There are very few cases where a table will be the worst format to use. However, when you have a huge amount of data, you may wish to present some of it in a different format. Other formats for presenting data are explained in Sections 4–6.
+Detected text with confidence 1.000
+  Text: How do I design a table?
+Detected text with confidence 1.000
+  Text: As a student, you are likely to present data in a table after you have carried out an investigation, particularly when you are writing up the report. Some OU courses include a small-scale project and this is likely to be the point at which knowledge of how to design a table will be useful. The following steps form a reliable guide.
+Detected text with confidence 1.000
+  Text: 1 Collect the data. In the case of a project, you are likely to collect the data yourself, possibly from other written sources (in which case, these should be acknowledged). Alternatively, you may have been presented with data and asked to design a table.
+Detected text with confidence 1.000
+  Text: 2 Decide on a clear title. As with all forms of representation, a clear title is crucial in representing your work accurately. It should be decided on early so that you remain clear about the information you wish to show.
+Detected text with confidence 1.000
+  Text: 3 Decide on the data to be presented. You need to be able to present data so that there is a helpful amount for someone to follow. More than about eight columns is likely to be rather overwhelming and make it difficult to reach conclusions from the figures.
+Detected text with confidence 1.000
+  Text: 4 Decide on the number of rows and columns. This depends on what you are trying to show in the table. Generally, the more columns there are, the fewer rows; and vice versa. Otherwise, the table may be unwieldy.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 15 text region(s)
+Text content preview:
+  1. 7
+  2. 3 Tables
+  3. What is a table?
+  4. A table should provide a clear summary record of a collection of data. Tables have a number of columns and rows, depending on the amount of data and the detail shown.
+  5. Tables are a very common way of putting information across to people, so common that we probably don’t notice that they are there most of the time. On the other hand, they can look quite formidable when there is a lot of information presented at once, and finding your way around them can be hard. To be easy to read, all tables must have a title and sub-headings. Often, the text around the table will have details of where the information in the table has come from.
+  6. When are tables used?
+  7. Within your course, tables are likely to be used as a particular structured format to summarize numerical information. They tend to be used to present data as a summary and as a starting point for discussion. But someone always prepares tables. So always be aware of where the table that you are looking at has come from. Could the source be trying to tell you something in particular? For example, if a table were summarizing the costs of running a hospital, would you expect figures from the government or the local administrators to be more accurate? Why is that?
+  8. When is a table not a good format to use?
+  9. There are very few cases where a table will be the worst format to use. However, when you have a huge amount of data, you may wish to present some of it in a different format. Other formats for presenting data are explained in Sections 4–6.
+  10. How do I design a table?
+  ... and 5 more
+
+===== PAGE 10 =====
+Detected text with confidence 1.000
+  Text: 8
+Detected text with confidence 1.000
+  Text: 5 Decide on the row and column headings. Do not be afraid to use simple headings that follow from the nature of your data and what your table is showing. Titles for column and row headings should be clear and unambiguous (like the title).
+Detected text with confidence 1.000
+  Text: 6 Draw the table outline.
+Detected text with confidence 1.000
+  Text: ACTIVITY 3
+Detected text with confidence 1.000
+  Text: Imagine that you have been asked to investigate population growth in the EU. You might be considering the details of population growth or you may be thinking about representing the reasons for population growth.
+Detected text with confidence 1.000
+  Text: Follow the above steps to design and draw a table outline. Try to think briefly about aspects of population growth that might be represented before you follow the example in the discussion below. Remember that you are thinking about the design of a table here, you do not need to complete the table with data.
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: 1 Collect the data. You would probably want to find data on population numbers, perhaps over a five- or ten-year period. You might also consider numbers of children that women in each coun- try might have, and information about mortality rates either among children or across all age ranges. You might consider emigration, immigration and population growth esti- mates. You may have thought of other things as well; these are only a guide.
+Detected text with confidence 1.000
+  Text: 2 Decide on a clear title. In this case, it could be either ‘Population growth in the EU’ or ‘Reasons for population growth in the EU’, depending on the approach that you wish to take.
+Detected text with confidence 1.000
+  Text: 3 Decide on the data to be presented. What do you want the table to represent? How complex does it need to be in the context of your imaginary investigation? You might decide, for example, that a simple table of data about the population size ten years ago, today and an estimate for ten years’ time (for each EU country) would be enough. Alternatively, you might decide on something much more complex and look at all of the issues suggested above. If you do this, you need to decide on the format of the data. You would want something that makes comparisons easy, so you could think about using information in a ‘rate per 1000’ format. For example, the number of children who die before the age of three, per 1000 born.
+Detected text with confidence 1.000
+  Text: 4 Decide on the total number of rows and columns. There will sixteen rows (one for the headings and one for each of the fifteen EU coun- tries at the time of writing). There will be four columns (one for the list of countries and one for each set of population figures).
+Detected text with confidence 1.000
+  Text: 5 Decide on the row and column headings. For the simple table ‘Population growth in the EU’, the EU countries column can be headed ‘Country’, the ten-year-old data column headed ‘Population in 1989 (thousands)’, the current data column headed ‘Population in 1999 (thousands)’ and the predicted data column headed ‘Population in 2009 (thousands) (Estimated)’. Each row starts with the name of an EU country.
+Detected text with confidence 1.000
+  Text: 6 Draw the table outline.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 13 text region(s)
+Text content preview:
+  1. 8
+  2. 5 Decide on the row and column headings. Do not be afraid to use simple headings that follow from the nature of your data and what your table is showing. Titles for column and row headings should be clear and unambiguous (like the title).
+  3. 6 Draw the table outline.
+  4. ACTIVITY 3
+  5. Imagine that you have been asked to investigate population growth in the EU. You might be considering the details of population growth or you may be thinking about representing the reasons for population growth.
+  6. Follow the above steps to design and draw a table outline. Try to think briefly about aspects of population growth that might be represented before you follow the example in the discussion below. Remember that you are thinking about the design of a table here, you do not need to complete the table with data.
+  7. Discussion
+  8. 1 Collect the data. You would probably want to find data on population numbers, perhaps over a five- or ten-year period. You might also consider numbers of children that women in each coun- try might have, and information about mortality rates either among children or across all age ranges. You might consider emigration, immigration and population growth esti- mates. You may have thought of other things as well; these are only a guide.
+  9. 2 Decide on a clear title. In this case, it could be either ‘Population growth in the EU’ or ‘Reasons for population growth in the EU’, depending on the approach that you wish to take.
+  10. 3 Decide on the data to be presented. What do you want the table to represent? How complex does it need to be in the context of your imaginary investigation? You might decide, for example, that a simple table of data about the population size ten years ago, today and an estimate for ten years’ time (for each EU country) would be enough. Alternatively, you might decide on something much more complex and look at all of the issues suggested above. If you do this, you need to decide on the format of the data. You would want something that makes comparisons easy, so you could think about using information in a ‘rate per 1000’ format. For example, the number of children who die before the age of three, per 1000 born.
+  ... and 3 more
+
+===== PAGE 11 =====
+Detected text with confidence 1.000
+  Text: 9
+Detected text with confidence 1.000
+  Text: Population growth in the EU
+Detected text with confidence 1.000
+  Text: Country Population in 1989 Population in 1999 Population in 2009 (thousands) (thousands) (thousands) (Estimated)
+Detected text with confidence 1.000
+  Text: Austria
+Detected text with confidence 1.000
+  Text: Belgium
+Detected text with confidence 1.000
+  Text: Denmark
+Detected text with confidence 1.000
+  Text: Finland
+Detected text with confidence 1.000
+  Text: France
+Detected text with confidence 1.000
+  Text: Germany
+Detected text with confidence 1.000
+  Text: Greece
+Detected text with confidence 1.000
+  Text: Irish Republic
+Detected text with confidence 1.000
+  Text: Italy
+Detected text with confidence 1.000
+  Text: Luxembourg
+Detected text with confidence 1.000
+  Text: Netherlands
+Detected text with confidence 1.000
+  Text: Portugal
+Detected text with confidence 1.000
+  Text: Spain
+Detected text with confidence 1.000
+  Text: Sweden
+Detected text with confidence 1.000
+  Text: United Kingdom
+Detected text with confidence 1.000
+  Text: This table design is easy to understand and clearly labelled. If it were in a project, it would be easy to see whether or not you had carried out the investigation that you were asked for.
+Detected text with confidence 1.000
+  Text: ACTIVITY 4
+Detected text with confidence 1.000
+  Text: Now try an example of your own. Imagine that you have been asked to measure the pulse rates of three volunteers on ten occasions, at five-minute intervals and design a table to show the results. As with the example above, you aren’t expected to find the data that would go into the table, just to design an appropriate table in outline. Use the same six steps again.
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: See Section 10, page 35.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 23 text region(s)
+Text content preview:
+  1. 9
+  2. Population growth in the EU
+  3. Country Population in 1989 Population in 1999 Population in 2009 (thousands) (thousands) (thousands) (Estimated)
+  4. Austria
+  5. Belgium
+  6. Denmark
+  7. Finland
+  8. France
+  9. Germany
+  10. Greece
+  ... and 13 more
+
+===== PAGE 12 =====
+Detected text with confidence 1.000
+  Text: 10
+Detected text with confidence 1.000
+  Text: 4 Line graphs
+Detected text with confidence 1.000
+  Text: This section covers line graphs. We define the format, give some ideas about when it should be used, and draw some graphs. You can have a go at drawing a line graph in Activity 6, based on data that we supply. The discussion for this activity is in Section 10.
+Detected text with confidence 1.000
+  Text: What is a line graph?
+Detected text with confidence 1.000
+  Text: A line graph, at its simplest, is a diagram that shows a line joining several points, or a line that shows the best possible relationship between the points. Sometimes the line will go through all of the points, and sometimes it will show the best possible fit. The line does not have to be a straight one; it can be a curve, though the techniques for drawing curved line graphs are beyond the scope of this toolkit.
+Detected text with confidence 1.000
+  Text: When are line graphs used?
+Detected text with confidence 1.000
+  Text: A line graph shows a relationship between two variables. In other words, it shows how one thing varies by comparison to another. For example, a distance–time graph shows distance varying against the time of day, or the start time of a journey. The distance increases when a vehicle is moving but remains the same when the vehicle is stationary.
+Detected text with confidence 1.000
+  Text: When is a line graph not a good format to use?
+Detected text with confidence 1.000
+  Text: When you have a large amount of data without an obvious link. For example, when your data shows shares of a whole, in which case, you would use a pie chart.
+Detected text with confidence 1.000
+  Text: How do I draw a line graph?
+Detected text with confidence 1.000
+  Text: The process is as the steps below outline.
+Detected text with confidence 1.000
+  Text: 1 Collect the data. In other words, decide on the data that you wish to represent and collect it in a format that shows one value being compared with another.
+Detected text with confidence 1.000
+  Text: 2 Decide on a clear title. You may be able to use the heading of a table from which you are getting data. Alternatively, you may need to define the title yourself.
+Detected text with confidence 1.000
+  Text: 3 Decide on the values that you wish to show on the horizontal axis and on the vertical axis. When you are showing a relationship between two sets of values, one set always depends on the other and is called the dependent data. The set of values that is depended on is called the independent data. Line graphs are drawn so that the independent data are on the horizontal axis and the dependent data are on the vertical axis. Consider, for example, the growth (i.e. increase in height) of a tree over time or sales of washing powder over time. In these cases, both growth and sales depend on time. So, in both cases, time is the independent data and would be plotted on the horizontal axis; tree height or sales figures would be plotted on the vertical axis. Axes must always be clearly labelled.
+Detected text with confidence 1.000
+  Text: 4 Decide on the scale. This can make a surprising difference to the way that the data looks. Normally, you should begin the vertical axis from zero.
+Detected text with confidence 1.000
+  Text: 5 Plot the graph. It is most usual to use graph paper to do this; although you may decide to use a computer. The level of accuracy depends on what is required. A sketch needs to be much less accurate, although it will still need a title and labels for the axes.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 16 text region(s)
+Text content preview:
+  1. 10
+  2. 4 Line graphs
+  3. This section covers line graphs. We define the format, give some ideas about when it should be used, and draw some graphs. You can have a go at drawing a line graph in Activity 6, based on data that we supply. The discussion for this activity is in Section 10.
+  4. What is a line graph?
+  5. A line graph, at its simplest, is a diagram that shows a line joining several points, or a line that shows the best possible relationship between the points. Sometimes the line will go through all of the points, and sometimes it will show the best possible fit. The line does not have to be a straight one; it can be a curve, though the techniques for drawing curved line graphs are beyond the scope of this toolkit.
+  6. When are line graphs used?
+  7. A line graph shows a relationship between two variables. In other words, it shows how one thing varies by comparison to another. For example, a distance–time graph shows distance varying against the time of day, or the start time of a journey. The distance increases when a vehicle is moving but remains the same when the vehicle is stationary.
+  8. When is a line graph not a good format to use?
+  9. When you have a large amount of data without an obvious link. For example, when your data shows shares of a whole, in which case, you would use a pie chart.
+  10. How do I draw a line graph?
+  ... and 6 more
+
+===== PAGE 13 =====
+Detected text with confidence 1.000
+  Text: 11
+Detected text with confidence 1.000
+  Text: ACTIVITY 5
+Detected text with confidence 1.000
+  Text: Line graphs are commonly used to show a direct relationship between data. For example, graphs for conversions between one amount and another, such as degrees Celsius and degrees Fahrenheit.
+Detected text with confidence 1.000
+  Text: You should now follow our calculation of a line graph from the information in Table 1. Table 1 Conversion of pounds sterling to euros based on the exchange rate in February 2000
+Detected text with confidence 1.000
+  Text: Currency       Equivalent units
+Detected text with confidence 1.000
+  Text: £ 1 2.5 4 7 8.6 10 12
+Detected text with confidence 1.000
+  Text: euro (to 3 d.p) 0.623 1.555 2.488 4.354 5.349 6.220 7.464
+Detected text with confidence 1.000
+  Text: 1 Collect the data. The data is given in Table 1.
+Detected text with confidence 1.000
+  Text: 2 Decide on a clear title. Conversion of pounds sterling to euros (February 2000).
+Detected text with confidence 1.000
+  Text: 3 Decide on the values that you wish to show on the horizontal axis and the vertical axis. As this is a conversion from pounds to euros, the number of euros is dependent on the number of pounds. Therefore, euros are the dependent values and pounds are the independent values, so you should plot pounds on the horizontal axis and euros on the   vertical axis. Remember to label the axes clearly.
+Detected text with confidence 1.000
+  Text: 4 Decide on the scale. Given the data, it looks sensible to begin both axes from zero. The horizontal axis needs to go up to at least 12, so a sensible scale is 0 to 13 in steps of one. The vertical axis needs to go up to almost 8, so a likely scale is 0 to 8 in steps of one.
+Detected text with confidence 1.000
+  Text: 5 Plot the graph (Figure 1).
+Detected text with confidence 1.000
+  Text: Figure 1 Conversion of pounds sterling to euros (February 2000)
+Detected text with confidence 1.000
+  Text: ACTIVITY 6
+Detected text with confidence 1.000
+  Text: When line graphs are drawn, the scale can often be misleading. Sometimes the graph seems to show something rather different from the data. This may be deliberate, to make a point, but sometimes it is accidental, perhaps because the author does not understand the best way to draw a graph.
+Detected text with confidence 1.000
+  Text: To show you what we mean, we would like you to use the data in Table 2 to draw two line graphs – both for the total turnover from June to November 1999, but one with the vertical axis starting at £6.5 billion and the other with it starting at zero.
+Detected text with confidence 1.000
+  Text: Euros
+Detected text with confidence 1.000
+  Text: 0
+Detected text with confidence 1.000
+  Text: 2
+Detected text with confidence 1.000
+  Text: 4
+Detected text with confidence 1.000
+  Text: 6
+Detected text with confidence 1.000
+  Text: 8
+Detected text with confidence 1.000
+  Text: Pounds sterling
+Detected text with confidence 1.000
+  Text: 5 10
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 7
+
+  Segment 1:
+    Color: Gray (#b4b4b4)
+    Percentage: 77.9%
+    Pixels: 725
+
+  Segment 2:
+    Color: Black (#1e1e1e)
+    Percentage: 5.3%
+    Pixels: 49
+
+  Segment 3:
+    Color: Gray (#969696)
+    Percentage: 4.7%
+    Pixels: 44
+
+  Segment 4:
+    Color: Mixed (#3c3c3c)
+    Percentage: 3.4%
+    Pixels: 32
+
+  Segment 5:
+    Color: Gray (#787878)
+    Percentage: 2.9%
+    Pixels: 27
+
+  Segment 6:
+    Color: White (#d2d2d2)
+    Percentage: 2.7%
+    Pixels: 25
+
+  Segment 7:
+    Color: Mixed (#5a5a5a)
+    Percentage: 1.6%
+    Pixels: 15
+
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- figure → pie_chart
+
+Detected 24 text region(s)
+Text content preview:
+  1. 11
+  2. ACTIVITY 5
+  3. Line graphs are commonly used to show a direct relationship between data. For example, graphs for conversions between one amount and another, such as degrees Celsius and degrees Fahrenheit.
+  4. You should now follow our calculation of a line graph from the information in Table 1. Table 1 Conversion of pounds sterling to euros based on the exchange rate in February 2000
+  5. Currency       Equivalent units
+  6. £ 1 2.5 4 7 8.6 10 12
+  7. euro (to 3 d.p) 0.623 1.555 2.488 4.354 5.349 6.220 7.464
+  8. 1 Collect the data. The data is given in Table 1.
+  9. 2 Decide on a clear title. Conversion of pounds sterling to euros (February 2000).
+  10. 3 Decide on the values that you wish to show on the horizontal axis and the vertical axis. As this is a conversion from pounds to euros, the number of euros is dependent on the number of pounds. Therefore, euros are the dependent values and pounds are the independent values, so you should plot pounds on the horizontal axis and euros on the   vertical axis. Remember to label the axes clearly.
+  ... and 14 more
+
+===== PAGE 14 =====
+Detected text with confidence 1.000
+  Text: 12
+Detected text with confidence 1.000
+  Text: Table 2 Total engineering turnover figures at current prices (£ billion)
+Detected text with confidence 1.000
+  Text: 1999 Total turnover Home turnover Export turnover (£ billion) (£ billion) (£ billion)
+Detected text with confidence 1.000
+  Text: June 8.1 4.6 3.5
+Detected text with confidence 1.000
+  Text: July 7.2 4.2 3
+Detected text with confidence 1.000
+  Text: August 7.1 4.2 2.8
+Detected text with confidence 1.000
+  Text: September 8.3 4.8 3.5
+Detected text with confidence 1.000
+  Text: October 7.6 4.4 3.2
+Detected text with confidence 1.000
+  Text: November 8.3 4.9 3.5
+Detected text with confidence 1.000
+  Text: Source: Office for National Statistics,  Engineering Turnover and Orders , November 1999
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: See Section 10, page 35.
+Detected text with confidence 1.000
+  Text: ACTIVITY 7
+Detected text with confidence 1.000
+  Text: What difference can you see between the two graphs you drew in Activity 6?
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: See Section 10, page 36.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 16 text region(s)
+Text content preview:
+  1. 12
+  2. Table 2 Total engineering turnover figures at current prices (£ billion)
+  3. 1999 Total turnover Home turnover Export turnover (£ billion) (£ billion) (£ billion)
+  4. June 8.1 4.6 3.5
+  5. July 7.2 4.2 3
+  6. August 7.1 4.2 2.8
+  7. September 8.3 4.8 3.5
+  8. October 7.6 4.4 3.2
+  9. November 8.3 4.9 3.5
+  10. Source: Office for National Statistics,  Engineering Turnover and Orders , November 1999
+  ... and 6 more
+
+===== PAGE 15 =====
+Detected text with confidence 1.000
+  Text: 13
+Detected text with confidence 1.000
+  Text: 5 Bar charts and histograms
+Detected text with confidence 1.000
+  Text: This section covers bar charts and histograms. We define each of these formats, give some ideas about when each should be used, and draw some charts and histograms. You can have a go at drawing a bar chart in Activity 9 and a histogram in Activity 13, based on data that we supply. The discussions for these activities are in Section 10.
+Detected text with confidence 1.000
+  Text: Bar charts
+Detected text with confidence 1.000
+  Text: What is a bar chart?
+Detected text with confidence 1.000
+  Text: A bar chart is a diagram in which the numerical values of the different variables are represented by the height or length of lines or rectangles of equal width. The bars or lines can be drawn vertically or horizontally.
+Detected text with confidence 1.000
+  Text: Figure 2 shows three bar charts illustrating the same data: the first has vertical bars, the second horizontal bars and the third has lines instead of bars.
+Detected text with confidence 1.000
+  Text: Figure 2 Popular car colours: three variations on the same bar chart
+Detected text with confidence 1.000
+  Text: When are bar charts used?
+Detected text with confidence 1.000
+  Text: A bar chart is a good method of representation if you want to illustrate a set of data in a way that is as easy to understand as it is simple to read. In general, a bar chart should be used for data that can be counted so, for example, we could use a bar chart to show the number of families with 0, 1, 2 or more children. A bar chart could also be used to show how many people in one area use each of the different modes of transport to get to work.
+Detected text with confidence 1.000
+  Text: Bar charts are very useful for comparing two or more sets of data, as you will see later. For example, the popularity of different modes of transport in two cities, or from one year to the next.
+Detected text with confidence 1.000
+  Text: When is a bar chart not a good format to use?
+Detected text with confidence 1.000
+  Text: A bar chart is not the best way to show the link or mathematical relationship between two sets of data, for this you would use a line graph.
+Detected text with confidence 1.000
+  Text: (b) Number of cars sold
+Detected text with confidence 1.000
+  Text: 0 5 10 15 20 25 30 35 40
+Detected text with confidence 1.000
+  Text: Colour
+Detected text with confidence 1.000
+  Text: red
+Detected text with confidence 1.000
+  Text: silver
+Detected text with confidence 1.000
+  Text: white
+Detected text with confidence 1.000
+  Text: blue
+Detected text with confidence 1.000
+  Text: green
+Detected text with confidence 1.000
+  Text: (c) Number of cars sold
+Detected text with confidence 1.000
+  Text: 0 5 10 15 20 25 30 35 40
+Detected text with confidence 1.000
+  Text: Colour
+Detected text with confidence 1.000
+  Text: red
+Detected text with confidence 1.000
+  Text: silver
+Detected text with confidence 1.000
+  Text: white
+Detected text with confidence 1.000
+  Text: blue
+Detected text with confidence 1.000
+  Text: green
+Detected text with confidence 1.000
+  Text: (a)
+Detected text with confidence 1.000
+  Text: Number of cars sold
+Detected text with confidence 1.000
+  Text: 0
+Detected text with confidence 1.000
+  Text: 5
+Detected text with confidence 1.000
+  Text: 10
+Detected text with confidence 1.000
+  Text: 15
+Detected text with confidence 1.000
+  Text: 20
+Detected text with confidence 1.000
+  Text: 25
+Detected text with confidence 1.000
+  Text: 30
+Detected text with confidence 1.000
+  Text: 35
+Detected text with confidence 1.000
+  Text: 40
+Detected text with confidence 1.000
+  Text: Colour
+Detected text with confidence 1.000
+  Text: red silver white blue green
+Detected figure with confidence 0.700
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 3
+
+  Segment 1:
+    Color: Gray (#b4d2d2)
+    Percentage: 88.5%
+    Pixels: 4392
+
+  Segment 2:
+    Color: Mixed (#5a5a5a)
+    Percentage: 7.5%
+    Pixels: 372
+
+  Segment 3:
+    Color: Gray (#b4b4b4)
+    Percentage: 4.0%
+    Pixels: 197
+
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 5
+
+  Segment 1:
+    Color: Gray (#b4d2d2)
+    Percentage: 88.5%
+    Pixels: 1446
+
+  Segment 2:
+    Color: Gray (#787878)
+    Percentage: 3.6%
+    Pixels: 59
+
+  Segment 3:
+    Color: Mixed (#5a5a5a)
+    Percentage: 3.1%
+    Pixels: 50
+
+  Segment 4:
+    Color: White (#d2d2d2)
+    Percentage: 2.9%
+    Pixels: 47
+
+  Segment 5:
+    Color: Gray (#b4b4b4)
+    Percentage: 1.2%
+    Pixels: 20
+
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- figure → line_chart
+- figure → pie_chart
+- figure → pie_chart
+
+Detected 42 text region(s)
+Text content preview:
+  1. 13
+  2. 5 Bar charts and histograms
+  3. This section covers bar charts and histograms. We define each of these formats, give some ideas about when each should be used, and draw some charts and histograms. You can have a go at drawing a bar chart in Activity 9 and a histogram in Activity 13, based on data that we supply. The discussions for these activities are in Section 10.
+  4. Bar charts
+  5. What is a bar chart?
+  6. A bar chart is a diagram in which the numerical values of the different variables are represented by the height or length of lines or rectangles of equal width. The bars or lines can be drawn vertically or horizontally.
+  7. Figure 2 shows three bar charts illustrating the same data: the first has vertical bars, the second horizontal bars and the third has lines instead of bars.
+  8. Figure 2 Popular car colours: three variations on the same bar chart
+  9. When are bar charts used?
+  10. A bar chart is a good method of representation if you want to illustrate a set of data in a way that is as easy to understand as it is simple to read. In general, a bar chart should be used for data that can be counted so, for example, we could use a bar chart to show the number of families with 0, 1, 2 or more children. A bar chart could also be used to show how many people in one area use each of the different modes of transport to get to work.
+  ... and 32 more
+
+===== PAGE 16 =====
+Detected text with confidence 1.000
+  Text: 14
+Detected text with confidence 1.000
+  Text: How do I draw a bar chart?
+Detected text with confidence 1.000
+  Text: First, you need to decide what it is you want your chart to illustrate. This may be governed by the data you have access to or you might need to collect the data yourself. Then the process is as below.
+Detected text with confidence 1.000
+  Text: 1 Decide on a clear title. The title should be a brief description of the data that you want to show.
+Detected text with confidence 1.000
+  Text: 2 Identify how many bars are needed. The bars correspond to the number of categories you have. For instance, if you are looking at modes of transport then you might need six bars covering car, bus, train, motorbike, cycle or walk. A chart about the number of children per family might have eight bars for 0, 1, 2, 3, 4, 5, 6 and 7 or more. Bar charts can be drawn using either horizontal or vertical rectangles or lines. There are no rules governing which to use, but if the labels for the categories are quite long, they will easier to read if the bars are on the vertical axis.
+Detected text with confidence 1.000
+  Text: 3 Identify the scale you need for the other axis. Look at each category and decide which is the largest; the other axis has to go up to at least this value. You might also find it useful to check the value of the smallest category, so that you choose a scale to accommodate all the values. The scale should start at zero.
+Detected text with confidence 1.000
+  Text: 4 Draw and label the two axes. The labels should be simple and as clear as possible. The units should also be shown, if appropriate.
+Detected text with confidence 1.000
+  Text: 5 Add the bars. In a bar chart, strictly speaking, the bars should not touch; each one should be a separate rectangle. The gap between the rectangles or lines serves to show that the categories are distinct. You can use a solid line instead of a rectangle or bar, but you will not see this type of bar chart very often.
+Detected text with confidence 1.000
+  Text: ACTIVITY 8
+Detected text with confidence 1.000
+  Text: You should now follow our calculation of a bar chart from the information in Table 3.
+Detected text with confidence 1.000
+  Text: Table 3 Average distance travelled per person per year in Paris
+Detected text with confidence 1.000
+  Text: Mode of transport Km
+Detected text with confidence 1.000
+  Text: walk 244
+Detected text with confidence 1.000
+  Text: local bus 297
+Detected text with confidence 1.000
+  Text: rail 336
+Detected text with confidence 1.000
+  Text: cycle 44
+Detected text with confidence 1.000
+  Text: 1 Decide on a clear title. The title of Table 3 is appropriate.
+Detected text with confidence 1.000
+  Text: 2 Identify how many bars are needed. There are four categories here, so you need four bars covering local bus, rail, cycle and walk. Given the short labels that will be needed for the bars, they could easily go on the horizontal axis.
+Detected text with confidence 1.000
+  Text: 3 Identify the scale you need for the other axis. The scale to cover the distances is quite considerable: its highest value must be at least 336 and if possible, it should start at zero. If the bars are on the horizontal axis, the distance scale will be on the vertical axis.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 19 text region(s)
+Text content preview:
+  1. 14
+  2. How do I draw a bar chart?
+  3. First, you need to decide what it is you want your chart to illustrate. This may be governed by the data you have access to or you might need to collect the data yourself. Then the process is as below.
+  4. 1 Decide on a clear title. The title should be a brief description of the data that you want to show.
+  5. 2 Identify how many bars are needed. The bars correspond to the number of categories you have. For instance, if you are looking at modes of transport then you might need six bars covering car, bus, train, motorbike, cycle or walk. A chart about the number of children per family might have eight bars for 0, 1, 2, 3, 4, 5, 6 and 7 or more. Bar charts can be drawn using either horizontal or vertical rectangles or lines. There are no rules governing which to use, but if the labels for the categories are quite long, they will easier to read if the bars are on the vertical axis.
+  6. 3 Identify the scale you need for the other axis. Look at each category and decide which is the largest; the other axis has to go up to at least this value. You might also find it useful to check the value of the smallest category, so that you choose a scale to accommodate all the values. The scale should start at zero.
+  7. 4 Draw and label the two axes. The labels should be simple and as clear as possible. The units should also be shown, if appropriate.
+  8. 5 Add the bars. In a bar chart, strictly speaking, the bars should not touch; each one should be a separate rectangle. The gap between the rectangles or lines serves to show that the categories are distinct. You can use a solid line instead of a rectangle or bar, but you will not see this type of bar chart very often.
+  9. ACTIVITY 8
+  10. You should now follow our calculation of a bar chart from the information in Table 3.
+  ... and 9 more
+
+===== PAGE 17 =====
+Detected text with confidence 1.000
+  Text: 15
+Detected text with confidence 1.000
+  Text: 4 Draw and label the two axes. The labels are simply ‘Kilometres’ or ‘Km’ for the vertical axis and ‘Mode of transport’ for the horizontal axis.
+Detected text with confidence 1.000
+  Text: 5 Add the bars. Remember to keep the bars separate and to label each one clearly (Figure 3).
+Detected text with confidence 1.000
+  Text: Figure 3 Average distance travelled per person per year in Paris (i)
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: This bar chart has been drawn using vertical bars or rectangles and with a vertical scale of 0–400 in steps of 50. The order of the bars reflects the order in which the categories were given in the data table, but many people would have chosen to put the bars in order of size, either descending or ascending. Generally speaking, unless the order is obvious from the categories, for example different years, it doesn’t matter what order you use.
+Detected text with confidence 1.000
+  Text: This bar chart could also be drawn with horizontal bars as in Figure 4.
+Detected text with confidence 1.000
+  Text: Figure 4 Average distance travelled per person per year in Paris (ii)
+Detected text with confidence 1.000
+  Text: As you can see, it is not possible to use either of these charts to read off accurate figures for the number of miles travelled per person per year using any of the modes of transport shown. However, both charts give a good idea of the approximate number of miles travelled using each mode of transport and show how each of the modes of transport compare.
+Detected text with confidence 1.000
+  Text: If it is important that the reader knows exactly what the distances are, either the scale should be such that the values can be read off accurately (this is not always practical or possible) or the values should be inserted at the end of each of the bars (Figure 5).
+Detected text with confidence 1.000
+  Text: 0
+Detected text with confidence 1.000
+  Text: Kilometres
+Detected text with confidence 1.000
+  Text: 50
+Detected text with confidence 1.000
+  Text: 100
+Detected text with confidence 1.000
+  Text: 150
+Detected text with confidence 1.000
+  Text: 200
+Detected text with confidence 1.000
+  Text: 250
+Detected text with confidence 1.000
+  Text: 300
+Detected text with confidence 1.000
+  Text: 350
+Detected text with confidence 1.000
+  Text: 400
+Detected text with confidence 1.000
+  Text: Mode of transport
+Detected text with confidence 1.000
+  Text: walk local bus rail cycle
+Detected text with confidence 1.000
+  Text: 0
+Detected text with confidence 1.000
+  Text: Kilometres
+Detected text with confidence 1.000
+  Text: 50 100 150 200 250 300 350 400
+Detected text with confidence 1.000
+  Text: Mode of transport
+Detected text with confidence 1.000
+  Text: walk
+Detected text with confidence 1.000
+  Text: local bus
+Detected text with confidence 1.000
+  Text: rail
+Detected text with confidence 1.000
+  Text: cycle
+Detected figure with confidence 0.700
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 6
+
+  Segment 1:
+    Color: Gray (#b4d2d2)
+    Percentage: 85.0%
+    Pixels: 1933
+
+  Segment 2:
+    Color: White (#d2d2d2)
+    Percentage: 3.3%
+    Pixels: 76
+
+  Segment 3:
+    Color: Mixed (#3c3c3c)
+    Percentage: 3.3%
+    Pixels: 76
+
+  Segment 4:
+    Color: Mixed (#5a5a5a)
+    Percentage: 3.2%
+    Pixels: 72
+
+  Segment 5:
+    Color: Gray (#b4b4b4)
+    Percentage: 3.1%
+    Pixels: 71
+
+  Segment 6:
+    Color: Gray (#969696)
+    Percentage: 2.1%
+    Pixels: 47
+
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- figure → line_chart
+- figure → pie_chart
+
+Detected 30 text region(s)
+Text content preview:
+  1. 15
+  2. 4 Draw and label the two axes. The labels are simply ‘Kilometres’ or ‘Km’ for the vertical axis and ‘Mode of transport’ for the horizontal axis.
+  3. 5 Add the bars. Remember to keep the bars separate and to label each one clearly (Figure 3).
+  4. Figure 3 Average distance travelled per person per year in Paris (i)
+  5. Discussion
+  6. This bar chart has been drawn using vertical bars or rectangles and with a vertical scale of 0–400 in steps of 50. The order of the bars reflects the order in which the categories were given in the data table, but many people would have chosen to put the bars in order of size, either descending or ascending. Generally speaking, unless the order is obvious from the categories, for example different years, it doesn’t matter what order you use.
+  7. This bar chart could also be drawn with horizontal bars as in Figure 4.
+  8. Figure 4 Average distance travelled per person per year in Paris (ii)
+  9. As you can see, it is not possible to use either of these charts to read off accurate figures for the number of miles travelled per person per year using any of the modes of transport shown. However, both charts give a good idea of the approximate number of miles travelled using each mode of transport and show how each of the modes of transport compare.
+  10. If it is important that the reader knows exactly what the distances are, either the scale should be such that the values can be read off accurately (this is not always practical or possible) or the values should be inserted at the end of each of the bars (Figure 5).
+  ... and 20 more
+
+===== PAGE 18 =====
+Detected text with confidence 1.000
+  Text: 16
+Detected text with confidence 1.000
+  Text: Figure 5 Average distance travelled per person per year in Paris (iii)
+Detected text with confidence 1.000
+  Text: Bar charts can be used to compare two sets of data. Suppose you wanted to compare the data for average distances travelled per person per year in Paris with similar data for London (shown in Table 4).
+Detected text with confidence 1.000
+  Text: Table 4 Average distance travelled per person per year in London
+Detected text with confidence 1.000
+  Text: Mode of transport Km
+Detected text with confidence 1.000
+  Text: walk 281
+Detected text with confidence 1.000
+  Text: local bus 353
+Detected text with confidence 1.000
+  Text: rail 784
+Detected text with confidence 1.000
+  Text: cycle 45
+Detected text with confidence 1.000
+  Text: By following the same steps with the London data as with the Paris data, you could put both sets of bars on the same graph, but note that you would need to change the scale on the vertical axis to accommodate the much greater distance travelled by rail in London. The bar chart comparing the two sets of data looks like Figure 6.
+Detected text with confidence 1.000
+  Text: Figure 6 Average distance travelled per person per year in Paris and in London
+Detected text with confidence 1.000
+  Text: 0
+Detected text with confidence 1.000
+  Text: Kilometres
+Detected text with confidence 1.000
+  Text: 50
+Detected text with confidence 1.000
+  Text: 100
+Detected text with confidence 1.000
+  Text: 150
+Detected text with confidence 1.000
+  Text: 200
+Detected text with confidence 1.000
+  Text: 250
+Detected text with confidence 1.000
+  Text: 300
+Detected text with confidence 1.000
+  Text: 350
+Detected text with confidence 1.000
+  Text: 400
+Detected text with confidence 1.000
+  Text: Mode of transport
+Detected text with confidence 1.000
+  Text: walk local bus rail cycle
+Detected text with confidence 1.000
+  Text: 244
+Detected text with confidence 1.000
+  Text: 297
+Detected text with confidence 1.000
+  Text: 336
+Detected text with confidence 1.000
+  Text: 44
+Detected text with confidence 1.000
+  Text: 0
+Detected text with confidence 1.000
+  Text: Kilometres
+Detected text with confidence 1.000
+  Text: Mode of transport
+Detected text with confidence 1.000
+  Text: walk local bus rail cycle
+Detected text with confidence 1.000
+  Text: 200
+Detected text with confidence 1.000
+  Text: 400
+Detected text with confidence 1.000
+  Text: 600
+Detected text with confidence 1.000
+  Text: 800
+Detected text with confidence 1.000
+  Text: 1000
+Detected text with confidence 1.000
+  Text: Paris London
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 6
+
+  Segment 1:
+    Color: Black (#1e1e1e)
+    Percentage: 56.8%
+    Pixels: 2975
+
+  Segment 2:
+    Color: Gray (#b4d2d2)
+    Percentage: 29.5%
+    Pixels: 1542
+
+  Segment 3:
+    Color: Gray (#787878)
+    Percentage: 5.6%
+    Pixels: 292
+
+  Segment 4:
+    Color: Gray (#b4b4b4)
+    Percentage: 3.2%
+    Pixels: 169
+
+  Segment 5:
+    Color: White (#d2d2d2)
+    Percentage: 2.5%
+    Pixels: 129
+
+  Segment 6:
+    Color: Gray (#969696)
+    Percentage: 1.8%
+    Pixels: 94
+
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 4
+
+  Segment 1:
+    Color: Gray (#b4d2d2)
+    Percentage: 89.0%
+    Pixels: 11416
+
+  Segment 2:
+    Color: Gray (#787878)
+    Percentage: 3.7%
+    Pixels: 479
+
+  Segment 3:
+    Color: Gray (#969696)
+    Percentage: 3.5%
+    Pixels: 453
+
+  Segment 4:
+    Color: Mixed (#5a5a5a)
+    Percentage: 2.5%
+    Pixels: 315
+
+  Labels: 244, 297, 336, 44
+
+  === Matched Breakdown ===
+    1. 244: 89.0% (Gray)
+    2. 297: 3.7% (Gray)
+    3. 336: 3.5% (Gray)
+    4. 44: 2.5% (Mixed)
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- figure → pie_chart
+- figure → pie_chart
+
+Detected 37 text region(s)
+Text content preview:
+  1. 16
+  2. Figure 5 Average distance travelled per person per year in Paris (iii)
+  3. Bar charts can be used to compare two sets of data. Suppose you wanted to compare the data for average distances travelled per person per year in Paris with similar data for London (shown in Table 4).
+  4. Table 4 Average distance travelled per person per year in London
+  5. Mode of transport Km
+  6. walk 281
+  7. local bus 353
+  8. rail 784
+  9. cycle 45
+  10. By following the same steps with the London data as with the Paris data, you could put both sets of bars on the same graph, but note that you would need to change the scale on the vertical axis to accommodate the much greater distance travelled by rail in London. The bar chart comparing the two sets of data looks like Figure 6.
+  ... and 27 more
+
+===== PAGE 19 =====
+Detected text with confidence 1.000
+  Text: 17
+Detected text with confidence 1.000
+  Text: ACTIVITY 9
+Detected text with confidence 1.000
+  Text: Now try drawing a bar chart using the same steps and the information in Table 5.
+Detected text with confidence 1.000
+  Text: Table 5 Attendance at cultural events in Great Britain, 1993–94
+Detected text with confidence 1.000
+  Text: Cultural event percentage of the adult population (attending regularly or occasionally)
+Detected text with confidence 1.000
+  Text: plays 24
+Detected text with confidence 1.000
+  Text: ballet 7
+Detected text with confidence 1.000
+  Text: contemporary dance 3
+Detected text with confidence 1.000
+  Text: opera 7
+Detected text with confidence 1.000
+  Text: classical music 12
+Detected text with confidence 1.000
+  Text: jazz 6
+Detected text with confidence 1.000
+  Text: art gallery 22
+Detected text with confidence 1.000
+  Text: cinema 50
+Detected text with confidence 1.000
+  Text: The most popular activity is going to the cinema; going to a play and visiting an art gallery are the next most popular activities.
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: See Section 10, page 36.
+Detected text with confidence 1.000
+  Text: Discrete and continuous variables
+Detected text with confidence 1.000
+  Text: You may have been wondering why bar charts are generally drawn with separate bars. There is a reason for this and to discover what it is, you need to look at the nature of the categories of data being used.
+Detected text with confidence 1.000
+  Text: Discrete variables
+Detected text with confidence 1.000
+  Text: The charts about different modes of transport and that on attendance figures at a range of cultural events all use what might be called ‘word categories’. Each category (e.g. bus, rail, cycle, and walk) is quite distinct from any other in the set of categories. Such distinct categories are known in mathematics as ‘discrete variables’.
+Detected text with confidence 1.000
+  Text: Word categories are not the only type of variable that is discrete; numbers can also be discrete. For example, at the beginning of this section, we mentioned that you could use a bar chart to plot the number of families with 0, 1, 2 or more children. Here, the number of children in a family is a discrete variable. So too are the number of goals scored per match by a football team, and the number of bedrooms in a house. Bar charts are normally drawn with separate bars in order to emphasize the discrete nature of the data.
+Detected text with confidence 1.000
+  Text: Discrete variables often relate to  counted  items.
+Detected text with confidence 1.000
+  Text: Continuous variables
+Detected text with confidence 1.000
+  Text: Not all numbers are discrete. Consider the following measurements:
+Detected text with confidence 1.000
+  Text: I  times to run a marathon
+Detected text with confidence 1.000
+  Text: I  temperatures recorded at intervals during a day
+Detected text with confidence 1.000
+  Text: I  weight of each bunch of grapes sold at a supermarket yesterday.
+Detected text with confidence 1.000
+  Text: Time, temperature and weight are all examples of numerical data, but there is not a restricted set of values that they can take. Whereas you can have 2 or 3 children in a family but not 2.5, with temperature it is possible to have not only 22  ° C and 23  ° C but
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 28 text region(s)
+Text content preview:
+  1. 17
+  2. ACTIVITY 9
+  3. Now try drawing a bar chart using the same steps and the information in Table 5.
+  4. Table 5 Attendance at cultural events in Great Britain, 1993–94
+  5. Cultural event percentage of the adult population (attending regularly or occasionally)
+  6. plays 24
+  7. ballet 7
+  8. contemporary dance 3
+  9. opera 7
+  10. classical music 12
+  ... and 18 more
+
+===== PAGE 20 =====
+Detected text with confidence 1.000
+  Text: 18
+Detected text with confidence 1.000
+  Text: also 22.1  ° C, 22.25  ° C, 22.97  ° C as well. This type of variable is restricted only by the accuracy with which the measurement can be made. Such variables are known as ‘continuous variables’.
+Detected text with confidence 1.000
+  Text: Continuous variables often relate to  measured  items.
+Detected text with confidence 1.000
+  Text: ACTIVITY 10
+Detected text with confidence 1.000
+  Text: Consider a randomly selected group of students living in the UK and continental Western Europe. You could collect information about, say, their hair colour and their occupation. What other characteristics of this group could you collect information about?
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: Here is our list, you may be able to think of others: sex, age, height, number of children, weight, shoe size, year of birth, nearest city, colour of eyes, first language, country of birth.
+Detected text with confidence 1.000
+  Text: Each of these characteristics or variables will produce different sets of data, and each member of the group of students is likely to be different from at least one other member of the group for each of these variables. Some variables will have very few categories (e.g. sex has only two: male and female) and others too many to list (e.g. nearest city could include any city in Europe).
+Detected text with confidence 1.000
+  Text: ACTIVITY 11
+Detected text with confidence 1.000
+  Text: Now look at your list of variables for the students living in the UK and continental Western Europe and decide which are discrete and which are continuous.
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: Here is our list:
+Detected text with confidence 1.000
+  Text: I discrete variables – sex – number of children – shoe size – nearest city – colour of eyes – first language – country of birth – year of birth
+Detected text with confidence 1.000
+  Text: I continuous variables – age – height – weight.
+Detected text with confidence 1.000
+  Text: You might have found it difficult to decide where to put the variable ‘year of birth’. A year is a measurement of time and could be considered as a continuous variable. However, it is usual to consider a year as a whole number and record information relating to a complete year, which is why we have listed ‘year of birth’ as a discrete variable. There are no hard and fast rules about this; you will find the variables ‘year’ and ‘year of birth’ considered as both discrete and continuous variables.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 15 text region(s)
+Text content preview:
+  1. 18
+  2. also 22.1  ° C, 22.25  ° C, 22.97  ° C as well. This type of variable is restricted only by the accuracy with which the measurement can be made. Such variables are known as ‘continuous variables’.
+  3. Continuous variables often relate to  measured  items.
+  4. ACTIVITY 10
+  5. Consider a randomly selected group of students living in the UK and continental Western Europe. You could collect information about, say, their hair colour and their occupation. What other characteristics of this group could you collect information about?
+  6. Discussion
+  7. Here is our list, you may be able to think of others: sex, age, height, number of children, weight, shoe size, year of birth, nearest city, colour of eyes, first language, country of birth.
+  8. Each of these characteristics or variables will produce different sets of data, and each member of the group of students is likely to be different from at least one other member of the group for each of these variables. Some variables will have very few categories (e.g. sex has only two: male and female) and others too many to list (e.g. nearest city could include any city in Europe).
+  9. ACTIVITY 11
+  10. Now look at your list of variables for the students living in the UK and continental Western Europe and decide which are discrete and which are continuous.
+  ... and 5 more
+
+===== PAGE 21 =====
+Detected text with confidence 1.000
+  Text: 19
+Detected text with confidence 1.000
+  Text: Histograms
+Detected text with confidence 1.000
+  Text: What is a histogram?
+Detected text with confidence 1.000
+  Text: The simplest definition of a histogram is that it is a bar chart with the adjacent bars touching each other. Unlike a bar chart, histograms are usually drawn only with vertical bars. Generally, histograms are used to illustrate continuous data whereas bar charts are used to illustrate discrete data (distinct categories).
+Detected text with confidence 1.000
+  Text: When are histograms used?
+Detected text with confidence 1.000
+  Text: A histogram is also a good method of representation if you want to illustrate a set of data in a way that is as easy to understand as it is simple to read. A histogram should be used for data that is continuous or has been measured on a continuous number scale. For example, you could use a histogram to show the number of live births by age of the mother or the pulse-rates of a group of 100 students (Figure 7). The pulse-rates have been grouped into intervals of 5 and represent values from 55 to 104 beats per minute.
+Detected text with confidence 1.000
+  Text: Figure 7 Pulse-rates of a group of 100 students
+Detected text with confidence 1.000
+  Text: When is a histogram not a good format to use?
+Detected text with confidence 1.000
+  Text: A histogram is not the best way to show a link or mathematical relationship between two different sets of data.
+Detected text with confidence 1.000
+  Text: How do I draw a histogram?
+Detected text with confidence 1.000
+  Text: The method for drawing a histogram is very similar to that for a bar chart, but with the important difference that the bars or rectangles touch.
+Detected text with confidence 1.000
+  Text: 1 Decide on a clear title. The title should describe the data you want to illustrate.
+Detected text with confidence 1.000
+  Text: 2 Identify how many bars are needed along the horizontal axis. The bars correspond to the number of categories you have. Most histograms have intervals that are the same size but occasionally you may be asked to draw one with intervals of differing sizes. It is very important that you always check the size of each interval, as the width of each rectangle should correspond to its interval size. The histogram showing pulse rates (above) has equal intervals of 5.
+Detected text with confidence 1.000
+  Text: 3 Identify the scale you need for the vertical axis. The size of the largest category determines what value the vertical scale needs to go up to. It is usual to then mark off intervening values at regular intervals on the vertical axis. However, the size of these regular intervals will probably be determined by the sizes of the other categories. The scale should start from zero.
+Detected text with confidence 1.000
+  Text: 4 Draw and label the two axes. The labels should be simple and as clear as possible. The units should be shown, if appropriate.
+Detected text with confidence 1.000
+  Text: 0
+Detected text with confidence 1.000
+  Text: Number of students
+Detected text with confidence 1.000
+  Text: 5
+Detected text with confidence 1.000
+  Text: 10
+Detected text with confidence 1.000
+  Text: 15
+Detected text with confidence 1.000
+  Text: 20
+Detected text with confidence 1.000
+  Text: 25
+Detected text with confidence 1.000
+  Text: 30
+Detected text with confidence 1.000
+  Text: Pulse rate (beats per minute)
+Detected text with confidence 1.000
+  Text: 55–59 60–64 65–69 70–74 80–84 85–89 90–94 95–99 100–104 75–79
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 25 text region(s)
+Text content preview:
+  1. 19
+  2. Histograms
+  3. What is a histogram?
+  4. The simplest definition of a histogram is that it is a bar chart with the adjacent bars touching each other. Unlike a bar chart, histograms are usually drawn only with vertical bars. Generally, histograms are used to illustrate continuous data whereas bar charts are used to illustrate discrete data (distinct categories).
+  5. When are histograms used?
+  6. A histogram is also a good method of representation if you want to illustrate a set of data in a way that is as easy to understand as it is simple to read. A histogram should be used for data that is continuous or has been measured on a continuous number scale. For example, you could use a histogram to show the number of live births by age of the mother or the pulse-rates of a group of 100 students (Figure 7). The pulse-rates have been grouped into intervals of 5 and represent values from 55 to 104 beats per minute.
+  7. Figure 7 Pulse-rates of a group of 100 students
+  8. When is a histogram not a good format to use?
+  9. A histogram is not the best way to show a link or mathematical relationship between two different sets of data.
+  10. How do I draw a histogram?
+  ... and 15 more
+
+===== PAGE 22 =====
+Detected text with confidence 1.000
+  Text: 20
+Detected text with confidence 1.000
+  Text: 5 Add the bars. The bars of a histogram touch each other but should be visually distinct. This serves to illustrate that the data is continuous and is divided into a number of related categories.
+Detected text with confidence 1.000
+  Text: ACTIVITY 12
+Detected text with confidence 1.000
+  Text: You should now follow our calculation of a histogram from the information in Table 6.
+Detected text with confidence 1.000
+  Text: 100 people were asked to record exactly how much time they spent watching television during one particular weekend in June. The results are given in Table 6, which is untitled.
+Detected text with confidence 1.000
+  Text: Table 6
+Detected text with confidence 1.000
+  Text: Hours Number of people
+Detected text with confidence 1.000
+  Text: 0.00–0.99 7
+Detected text with confidence 1.000
+  Text: 1.00–1.99 19
+Detected text with confidence 1.000
+  Text: 2.00–2.99 24
+Detected text with confidence 1.000
+  Text: 3.00–3.99 32
+Detected text with confidence 1.000
+  Text: 4.00–4.99 10
+Detected text with confidence 1.000
+  Text: 5.00–5.99 5
+Detected text with confidence 1.000
+  Text: 6.00–6.99 3
+Detected text with confidence 1.000
+  Text: 1 As the title should describe the data, we chose ‘Number of hours of television watched by 100 people’. This title would fit both Table 6 and the histogram we want to draw.
+Detected text with confidence 1.000
+  Text: 2 There are seven categories, so we need seven bars along the horizontal axis. The intervals are all the same size.
+Detected text with confidence 1.000
+  Text: 3 The scale for the vertical axis depends on the number of people in each category: the smallest number is 3, the largest is 32, so the scale can run from 0 to 35 in intervals of 5.
+Detected text with confidence 1.000
+  Text: 4 The vertical axis should be labelled ‘Number of people’ and the horizontal axis ‘Hours’.
+Detected text with confidence 1.000
+  Text: 5 The bars are all the same width (because the intervals on the horizontal axis are all the same) and should touch each other (Figure 8).
+Detected text with confidence 1.000
+  Text: Figure 8 Number of hours of television watched by 100 people
+Detected text with confidence 1.000
+  Text: 0
+Detected text with confidence 1.000
+  Text: Number of people
+Detected text with confidence 1.000
+  Text: 5
+Detected text with confidence 1.000
+  Text: 10
+Detected text with confidence 1.000
+  Text: 15
+Detected text with confidence 1.000
+  Text: 20
+Detected text with confidence 1.000
+  Text: 25
+Detected text with confidence 1.000
+  Text: 30
+Detected text with confidence 1.000
+  Text: 35
+Detected text with confidence 1.000
+  Text: Hours
+Detected text with confidence 1.000
+  Text: 0.00–0.99 1.00–1.99 2.00–2.99 3.00–3.99 4.00–4.99 5.00–5.99 6.00–6.99
+Detected table with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- table
+
+Detected 31 text region(s)
+Text content preview:
+  1. 20
+  2. 5 Add the bars. The bars of a histogram touch each other but should be visually distinct. This serves to illustrate that the data is continuous and is divided into a number of related categories.
+  3. ACTIVITY 12
+  4. You should now follow our calculation of a histogram from the information in Table 6.
+  5. 100 people were asked to record exactly how much time they spent watching television during one particular weekend in June. The results are given in Table 6, which is untitled.
+  6. Table 6
+  7. Hours Number of people
+  8. 0.00–0.99 7
+  9. 1.00–1.99 19
+  10. 2.00–2.99 24
+  ... and 21 more
+
+===== PAGE 23 =====
+Detected text with confidence 1.000
+  Text: 21
+Detected text with confidence 1.000
+  Text: ACTIVITY 13
+Detected text with confidence 1.000
+  Text: Now try drawing a histogram using the same steps and the information in Table 7 (untitled). The data in Table 7 is from 1997 and gives the number of live births per 1000 women in the UK.
+Detected text with confidence 1.000
+  Text: Table 7
+Detected text with confidence 1.000
+  Text: Age group of mother in years Live births per 1000 women
+Detected text with confidence 1.000
+  Text: 15–19 30
+Detected text with confidence 1.000
+  Text: 20–24 75
+Detected text with confidence 1.000
+  Text: 25–29 104
+Detected text with confidence 1.000
+  Text: 30–34 89
+Detected text with confidence 1.000
+  Text: 35–39 39
+Detected text with confidence 1.000
+  Text: 40–44 7
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: See Section 10, page 37.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 13 text region(s)
+Text content preview:
+  1. 21
+  2. ACTIVITY 13
+  3. Now try drawing a histogram using the same steps and the information in Table 7 (untitled). The data in Table 7 is from 1997 and gives the number of live births per 1000 women in the UK.
+  4. Table 7
+  5. Age group of mother in years Live births per 1000 women
+  6. 15–19 30
+  7. 20–24 75
+  8. 25–29 104
+  9. 30–34 89
+  10. 35–39 39
+  ... and 3 more
+
+===== PAGE 24 =====
+Detected text with confidence 1.000
+  Text: 22
+Detected text with confidence 1.000
+  Text: 6 Pie charts
+Detected text with confidence 1.000
+  Text: This section covers pie charts. We define the format, give some ideas about when it should be used, and draw some charts. You can have a go at drawing a pie chart in Activity 16, based on data that we supply. The discussion for this activity is in Section 10.
+Detected text with confidence 1.000
+  Text: What is a pie chart?
+Detected text with confidence 1.000
+  Text: A pie chart is a circular chart (pie-shaped); it is split into segments to show percentages or the relative contributions of categories of data.
+Detected text with confidence 1.000
+  Text: When are pie charts used?
+Detected text with confidence 1.000
+  Text: A pie chart gives an immediate visual idea of the relative sizes of the shares of a whole. It is a good method of representation if you wish to compare a part of a group with the whole group. You could use a pie chart to show, say, advertising income, or market shares for different brands, or different types of sandwiches sold by a store. Pie charts don’t give very detailed information, but they do give a quick overall impression of your results. You can add more information into pie charts by inserting figures into each segment of the chart, or by giving a separate table as a reference. Pie charts are also useful for comparing two different things. For example, the share of goods that different supermarkets sell.
+Detected text with confidence 1.000
+  Text: When is a pie chart not a good format to use?
+Detected text with confidence 1.000
+  Text: A pie chart is not a good format for showing increases and decreases, numbers in each category, or direct relationships between numbers where one set of numbers depend on another. In the last case, a line graph would be a better format to use.
+Detected text with confidence 1.000
+  Text: How do I draw a pie chart?
+Detected text with confidence 1.000
+  Text: You must have data for which you need to show the proportion of each category as a part of the whole. Then the process is as below.
+Detected text with confidence 1.000
+  Text: 1 Collect the data so the number per category can be counted. In other words, decide on the data that you wish to represent and collect it all together in a format that shows shares of the whole.
+Detected text with confidence 1.000
+  Text: 2 Decide on a clear title. The title should be a brief description of the data that you wish to show. For example, if you wish to show market share of brands of washing powder, you could call the pie chart ‘Percentage market share of named brands of washing powder in the UK in (date)’.
+Detected text with confidence 1.000
+  Text: 3 Decide on the total number of categories. In other words, identify the categories that you will use. For example, with washing powder, there may be dozens of brands on the market, but most of the share of the market will be held by, say, half a dozen brands. Therefore, you might decide on those six along with a category called other. It depends very much on what you are trying to show, but pie charts are likely to be clearest with no more than eight categories.
+Detected text with confidence 1.000
+  Text: 4 Calculate the degree share in each category. First, add up the total number of instances that you have. For example, in the case of washing powders, the total number of instances might be the number of units sold in a year, so the share of the whole for each category would be the number of units sold in that category. To calculate degree share, you need to divide the share that the category has by the total units and then multiply by 360 (there are 360 degrees ( ° ) in a circle). So, if there are 200 units in all, and: category A has 40 units, its degree share =         x 360 = 72 °   40 200
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 15 text region(s)
+Text content preview:
+  1. 22
+  2. 6 Pie charts
+  3. This section covers pie charts. We define the format, give some ideas about when it should be used, and draw some charts. You can have a go at drawing a pie chart in Activity 16, based on data that we supply. The discussion for this activity is in Section 10.
+  4. What is a pie chart?
+  5. A pie chart is a circular chart (pie-shaped); it is split into segments to show percentages or the relative contributions of categories of data.
+  6. When are pie charts used?
+  7. A pie chart gives an immediate visual idea of the relative sizes of the shares of a whole. It is a good method of representation if you wish to compare a part of a group with the whole group. You could use a pie chart to show, say, advertising income, or market shares for different brands, or different types of sandwiches sold by a store. Pie charts don’t give very detailed information, but they do give a quick overall impression of your results. You can add more information into pie charts by inserting figures into each segment of the chart, or by giving a separate table as a reference. Pie charts are also useful for comparing two different things. For example, the share of goods that different supermarkets sell.
+  8. When is a pie chart not a good format to use?
+  9. A pie chart is not a good format for showing increases and decreases, numbers in each category, or direct relationships between numbers where one set of numbers depend on another. In the last case, a line graph would be a better format to use.
+  10. How do I draw a pie chart?
+  ... and 5 more
+
+===== PAGE 25 =====
+Detected text with confidence 1.000
+  Text: 23
+Detected text with confidence 1.000
+  Text: category B has 80 units, its degree share =     x 360 °  = 144 °
+Detected text with confidence 1.000
+  Text: category C has 50 units, its degree share =     x 360 °  = 90 °
+Detected text with confidence 1.000
+  Text: category D has 30 units, its degree share =     x 360 °  = 54 ° .
+Detected text with confidence 1.000
+  Text: 5 Make a final check that the number of degrees adds up to 360, then draw the pie chart.
+Detected text with confidence 1.000
+  Text: ACTIVITY 14
+Detected text with confidence 1.000
+  Text: To see what we mean, you should follow our calculation of a pie chart using the data in Table 8.
+Detected text with confidence 1.000
+  Text: Table 8 1992 Illinois population by race (raw data)
+Detected text with confidence 1.000
+  Text: Race Number of people (thousands)
+Detected text with confidence 1.000
+  Text: African–American 1756
+Detected text with confidence 1.000
+  Text: Asian, Pacific Islander 322
+Detected text with confidence 1.000
+  Text: Caucasian 9511
+Detected text with confidence 1.000
+  Text: Native American 25
+Detected text with confidence 1.000
+  Text: total population 11614
+Detected text with confidence 1.000
+  Text: Source:  Statistical Abstract of the US 1996–97,  Table No. 35
+Detected text with confidence 1.000
+  Text: 1 Collect the data so the number per category can be counted. Table 8 shows the data.
+Detected text with confidence 1.000
+  Text: 2 Decide on a clear title. Title: ‘1992 Illinois population by race (thousands)’.
+Detected text with confidence 1.000
+  Text: 3 Decide on the total number of responses. The number of categories is four (the four races).
+Detected text with confidence 1.000
+  Text: 4 Calculate the degree share in each category. As an example, here is the calculation of the degree share for African–Americans:
+Detected text with confidence 1.000
+  Text: x 360 = 54 (to nearest whole degree).
+Detected text with confidence 1.000
+  Text: The degree share for each category is shown in Table 9. Alternatively, you could calculate the percentage share of each category. Percentage share is calculated as follows (for the share of African–Americans):
+Detected text with confidence 1.000
+  Text: x 100 = 15 (to nearest whole number).
+Detected text with confidence 1.000
+  Text: Table 9 1992 Illinois population by race (raw data and degree share to nearest whole number)
+Detected text with confidence 1.000
+  Text: Race Number of people Degrees (thousands) (to nearest degree)
+Detected text with confidence 1.000
+  Text: African–American 1756 54
+Detected text with confidence 1.000
+  Text: Asian, Pacific Islander 322 10
+Detected text with confidence 1.000
+  Text: Caucasian 9511 295
+Detected text with confidence 1.000
+  Text: Native American 25 1
+Detected text with confidence 1.000
+  Text: total population 11614 360
+Detected text with confidence 1.000
+  Text: If you are working by hand, it is best to work to the nearest whole number because it is hard to be more accurate than this when drawing. Make a final check that the number of degrees adds up to 360, then draw the pie chart (Figure 9). If you are using a computer to draw the chart, the raw data will be enough and the computer will do the calculation for you.
+Detected text with confidence 1.000
+  Text: 80 200   50 200   30 200
+Detected text with confidence 1.000
+  Text: 1756 11614
+Detected text with confidence 1.000
+  Text: 1756 11614
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 33 text region(s)
+Text content preview:
+  1. 23
+  2. category B has 80 units, its degree share =     x 360 °  = 144 °
+  3. category C has 50 units, its degree share =     x 360 °  = 90 °
+  4. category D has 30 units, its degree share =     x 360 °  = 54 ° .
+  5. 5 Make a final check that the number of degrees adds up to 360, then draw the pie chart.
+  6. ACTIVITY 14
+  7. To see what we mean, you should follow our calculation of a pie chart using the data in Table 8.
+  8. Table 8 1992 Illinois population by race (raw data)
+  9. Race Number of people (thousands)
+  10. African–American 1756
+  ... and 23 more
+
+===== PAGE 26 =====
+Detected text with confidence 1.000
+  Text: 24
+Detected text with confidence 1.000
+  Text: Figure 9 1992 Illinois population by race (thousands)
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: It is not easy to see all the segments in Figure 9 as the Native American group is so much smaller than the others. To make the shares clearer, it is usual to draw an exploded pie chart (Figure 10).
+Detected text with confidence 1.000
+  Text: Figure 10 1992 Illinois population by race (thousands)
+Detected text with confidence 1.000
+  Text: Native American
+Detected text with confidence 1.000
+  Text: Caucasian
+Detected text with confidence 1.000
+  Text: African–American
+Detected text with confidence 1.000
+  Text: Asian, Pacific islander
+Detected text with confidence 1.000
+  Text: Caucasian
+Detected text with confidence 1.000
+  Text: African–American
+Detected text with confidence 1.000
+  Text: Asian, Pacific islander
+Detected text with confidence 1.000
+  Text: Native American
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 2
+
+  Segment 1:
+    Color: Gray (#b4d2d2)
+    Percentage: 89.9%
+    Pixels: 95300
+
+  Segment 2:
+    Color: Gray (#969696)
+    Percentage: 8.0%
+    Pixels: 8485
+
+  Labels: Caucasian, African–American
+
+  === Matched Breakdown ===
+    1. Caucasian: 89.9% (Gray)
+    2. African–American: 8.0% (Gray)
+Detected figure with confidence 0.700
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 2
+
+  Segment 1:
+    Color: Gray (#b4d2d2)
+    Percentage: 83.2%
+    Pixels: 94118
+
+  Segment 2:
+    Color: Gray (#969696)
+    Percentage: 14.9%
+    Pixels: 16882
+
+  Labels: Native American, Caucasian, African–American, Asian, Pacific islander
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- figure → pie_chart
+- figure → bar_chart
+- figure → pie_chart
+
+Detected 13 text region(s)
+Text content preview:
+  1. 24
+  2. Figure 9 1992 Illinois population by race (thousands)
+  3. Discussion
+  4. It is not easy to see all the segments in Figure 9 as the Native American group is so much smaller than the others. To make the shares clearer, it is usual to draw an exploded pie chart (Figure 10).
+  5. Figure 10 1992 Illinois population by race (thousands)
+  6. Native American
+  7. Caucasian
+  8. African–American
+  9. Asian, Pacific islander
+  10. Caucasian
+  ... and 3 more
+
+===== PAGE 27 =====
+Detected text with confidence 1.000
+  Text: 25
+Detected text with confidence 1.000
+  Text: ACTIVITY 15
+Detected text with confidence 1.000
+  Text: What do you think Figure 10 shows us?
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: See Section 10, page 38.
+Detected text with confidence 1.000
+  Text: ACTIVITY 16
+Detected text with confidence 1.000
+  Text: Now you can try drawing up a pie chart for yourself from the information below.
+Detected text with confidence 1.000
+  Text: The Retail Price Index (RPI) is a UK index that looks at the expenditure habits and costs in the UK of a ‘basket’ of goods. The basket contains all the consumer goods that an ‘average’ household can expect to buy over time, 600 in total. Two groups of households are excluded from this, to make it more representative: pensioners and the high earners. 120,000 measurements are taken each month. The index is calculated monthly, and you may be aware of it as the basis for the monthly headline inflation rate.
+Detected text with confidence 1.000
+  Text: The 600 consumer goods are split into areas of general consumption, such as food or housing. Table 10 shows some data on the relative expenditure of an ‘average’ household on goods in the housing sector of the basket. The relative expenditure on each of these goods is expressed in terms of a weight. So, for example, Table 10 shows that in 1998, in the ‘average’ household, three times as much was spent on council tax and rates as was spent on repairs and maintenance. As can be seen from the table, these weights change from year to year as expenditure changes. This is just a part of the data from the RPI.
+Detected text with confidence 1.000
+  Text: Table 10 Consumer price indices housing weights
+Detected text with confidence 1.000
+  Text: Consumer price index Weight 1998 Weight 1999
+Detected text with confidence 1.000
+  Text: housing 197 193
+Detected text with confidence 1.000
+  Text: rent 47 47
+Detected text with confidence 1.000
+  Text: MIPS 45 42
+Detected text with confidence 1.000
+  Text: Council Tax and rates 30 33
+Detected text with confidence 1.000
+  Text: water and other charges 12 12
+Detected text with confidence 1.000
+  Text: repairs and maintenance charges 10 10
+Detected text with confidence 1.000
+  Text: DIY materials 14 12
+Detected text with confidence 1.000
+  Text: dwelling insurance and ground rent 7 7
+Detected text with confidence 1.000
+  Text: house depreciation 32 30
+Detected text with confidence 1.000
+  Text: Source: Office For National Statistics,  Consumer Price Indices January 2000, Briefing Notes – Part 3 ,  RPI & HICP Detailed Briefing , published 15 February 2000
+Detected text with confidence 1.000
+  Text: Using the steps we have shown you, try to draw a pie chart using the 1998 data.
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: See Section 10, page 38.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 24 text region(s)
+Text content preview:
+  1. 25
+  2. ACTIVITY 15
+  3. What do you think Figure 10 shows us?
+  4. Discussion
+  5. See Section 10, page 38.
+  6. ACTIVITY 16
+  7. Now you can try drawing up a pie chart for yourself from the information below.
+  8. The Retail Price Index (RPI) is a UK index that looks at the expenditure habits and costs in the UK of a ‘basket’ of goods. The basket contains all the consumer goods that an ‘average’ household can expect to buy over time, 600 in total. Two groups of households are excluded from this, to make it more representative: pensioners and the high earners. 120,000 measurements are taken each month. The index is calculated monthly, and you may be aware of it as the basis for the monthly headline inflation rate.
+  9. The 600 consumer goods are split into areas of general consumption, such as food or housing. Table 10 shows some data on the relative expenditure of an ‘average’ household on goods in the housing sector of the basket. The relative expenditure on each of these goods is expressed in terms of a weight. So, for example, Table 10 shows that in 1998, in the ‘average’ household, three times as much was spent on council tax and rates as was spent on repairs and maintenance. As can be seen from the table, these weights change from year to year as expenditure changes. This is just a part of the data from the RPI.
+  10. Table 10 Consumer price indices housing weights
+  ... and 14 more
+
+===== PAGE 28 =====
+Detected text with confidence 1.000
+  Text: 26
+Detected text with confidence 1.000
+  Text: 7 Analysis
+Detected text with confidence 1.000
+  Text: Charts, graphs and tables are all very helpful ways of representing a set of data. However, they are not the only ways of passing on information about data. This section looks at how you can analyse a set of data to summarize the given information as briefly and simply as possible.
+Detected text with confidence 1.000
+  Text: Essentially, there are two features of a set of data that enable summarizing: the average and the spread. This section starts by looking at what is meant by ‘average’. If you have already read Student Toolkit 3  Working with Charts, Graphs and Tables , this will be familiar to you. However, we recommend that even if you do not read this part, you do try Activity 17. The section then considers frequency tables before moving on to look at spread.
+Detected text with confidence 1.000
+  Text: Averages
+Detected text with confidence 1.000
+  Text: Mean, median and mode
+Detected text with confidence 1.000
+  Text: The mean, median and mode are all types of average and are typical of the data they represent. Each has advantages and disadvantages, and can be used in different situations, but they all give us an idea of the general size of the values involved. Here we provide brief definitions, and some idea of when each should be used.
+Detected text with confidence 1.000
+  Text: The following set of data is the number of miles (to the nearest mile) walked in a week by a group of students. You are going to look at how to calculate the mean, median and mode of these values.
+Detected text with confidence 1.000
+  Text: Data set A: 1, 2, 2, 3, 4, 5, 5, 6, 6, 6, 6, 9, 11, 12, 14, 15
+Detected text with confidence 1.000
+  Text: Mean
+Detected text with confidence 1.000
+  Text: The mean is found by adding up all the values in a set of numbers and dividing that total by the number of values in the set.
+Detected text with confidence 1.000
+  Text: For data set A, the total is 107. There are 16 values, so you need to divide 107 by 16. This gives 6.6875. So, the mean of this set of data is 6.6875 miles.
+Detected text with confidence 1.000
+  Text: You also need to consider to how many decimal places you should quote. It is unlikely that the distance walked by each of the students would have been a complete number of miles, but the actual values have been rounded to the nearest whole number. As a result, you can only give the mean correct to one decimal place, or even to the nearest mile. Rounding 6.6875 to one decimal place gives 6.7 miles. If you look at the data, you will see that 6.7 seems to be quite a good average measure of these values.
+Detected text with confidence 1.000
+  Text: Many people would choose to calculate the mean of a set of data if they wanted to get an idea of a typical value of the set, but there are times when the mean isn’t as representative as you would like. For instance, if one of these students were a very keen walker, the largest value could have been, say, 50 miles not 15. If you replace the 15 by 50 and then recalculate the mean, the answer you get is 8.875 or 8.9 correct to one decimal place. Thus, the one value of 50 has significantly increased the value of the mean such that it is now less representative of the group of data as a whole.
+Detected text with confidence 1.000
+  Text: Another problem with using the mean is that sometimes when you calculate the mean of a set of data, the value you get is difficult to interpret. For example, if you calculate the mean number of children in a group of families, you could get a value like 2.1 or 2.3. Of course, it is not possible to have 2.3 children.
+Detected text with confidence 1.000
+  Text: Median
+Detected text with confidence 1.000
+  Text: The median is the middle value of a set of numbers arranged in ascending (or descending) order. If the set has an even number of values, then the median is the mean of the two middle numbers.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 17 text region(s)
+Text content preview:
+  1. 26
+  2. 7 Analysis
+  3. Charts, graphs and tables are all very helpful ways of representing a set of data. However, they are not the only ways of passing on information about data. This section looks at how you can analyse a set of data to summarize the given information as briefly and simply as possible.
+  4. Essentially, there are two features of a set of data that enable summarizing: the average and the spread. This section starts by looking at what is meant by ‘average’. If you have already read Student Toolkit 3  Working with Charts, Graphs and Tables , this will be familiar to you. However, we recommend that even if you do not read this part, you do try Activity 17. The section then considers frequency tables before moving on to look at spread.
+  5. Averages
+  6. Mean, median and mode
+  7. The mean, median and mode are all types of average and are typical of the data they represent. Each has advantages and disadvantages, and can be used in different situations, but they all give us an idea of the general size of the values involved. Here we provide brief definitions, and some idea of when each should be used.
+  8. The following set of data is the number of miles (to the nearest mile) walked in a week by a group of students. You are going to look at how to calculate the mean, median and mode of these values.
+  9. Data set A: 1, 2, 2, 3, 4, 5, 5, 6, 6, 6, 6, 9, 11, 12, 14, 15
+  10. Mean
+  ... and 7 more
+
+===== PAGE 29 =====
+Detected text with confidence 1.000
+  Text: 27
+Detected text with confidence 1.000
+  Text: Data set A is already in ascending order: 1, 2, 2, 3, 4, 5, 5, 6, 6, 6, 6, 9, 11, 12, 13, 16
+Detected text with confidence 1.000
+  Text: This is a set of 16 numbers, so the median is the mean of the two middle numbers, which are underlined (8 th  and 9 th  data values); the median is:
+Detected text with confidence 1.000
+  Text: (6 + 6)  ÷  2 = 6
+Detected text with confidence 1.000
+  Text: In some ways, this value is more representative of the group. For data set A, the median tells us that half the group walk 6 miles or less and half the group walk 6 miles or more. Here it doesn’t matter what the largest (or the smallest) value is; if the largest value were 50, the median would still be 6.
+Detected text with confidence 1.000
+  Text: Mode
+Detected text with confidence 1.000
+  Text: The mode (or modal value) is the most popular value in a set of numbers, that is the one that occurs most often.
+Detected text with confidence 1.000
+  Text: Looking at data set A, you can see that the mode is 6. In other words, more people walked 6 miles than any other distance.
+Detected text with confidence 1.000
+  Text: The value of the mode, like the median, is not affected by any particularly large or small values in the set.
+Detected text with confidence 1.000
+  Text: While every set of data has a mean and a median, it is not always possible to find a mode. Some sets of data have only single instances of each value, other sets of data have more than one value that occurs equally often.
+Detected text with confidence 1.000
+  Text: ACTIVITY 17
+Detected text with confidence 1.000
+  Text: The following set of data is the number of hours (to the nearest hour) of television watched by a group of students in a week.
+Detected text with confidence 1.000
+  Text: 8, 6, 2, 3, 6, 0, 5, 7, 3, 9, 1, 0, 5, 12, 6
+Detected text with confidence 1.000
+  Text: Calculate the mean, median and mode.
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: See Section 10, page 40.
+Detected text with confidence 1.000
+  Text: In Section 5, you looked at discrete and continuous variables. Table 11 summarizes which of the types of average can be used with which type of variable.
+Detected text with confidence 1.000
+  Text: Table 11 Summary of use of mean, median and mode with each type of variable
+Detected text with confidence 1.000
+  Text: Variable Mean Median Mode
+Detected text with confidence 1.000
+  Text: Discrete – not possible only if you can works for most types of word category order the data category data
+Detected text with confidence 1.000
+  Text: Discrete – numerical OK but answer may OK OK if at least one of the be difficult to interpret values occurs more than (e.g. 2.3 children) once
+Detected text with confidence 1.000
+  Text: Continuous OK OK data needs to be grouped
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 22 text region(s)
+Text content preview:
+  1. 27
+  2. Data set A is already in ascending order: 1, 2, 2, 3, 4, 5, 5, 6, 6, 6, 6, 9, 11, 12, 13, 16
+  3. This is a set of 16 numbers, so the median is the mean of the two middle numbers, which are underlined (8 th  and 9 th  data values); the median is:
+  4. (6 + 6)  ÷  2 = 6
+  5. In some ways, this value is more representative of the group. For data set A, the median tells us that half the group walk 6 miles or less and half the group walk 6 miles or more. Here it doesn’t matter what the largest (or the smallest) value is; if the largest value were 50, the median would still be 6.
+  6. Mode
+  7. The mode (or modal value) is the most popular value in a set of numbers, that is the one that occurs most often.
+  8. Looking at data set A, you can see that the mode is 6. In other words, more people walked 6 miles than any other distance.
+  9. The value of the mode, like the median, is not affected by any particularly large or small values in the set.
+  10. While every set of data has a mean and a median, it is not always possible to find a mode. Some sets of data have only single instances of each value, other sets of data have more than one value that occurs equally often.
+  ... and 12 more
+
+===== PAGE 30 =====
+Detected text with confidence 1.000
+  Text: 28
+Detected text with confidence 1.000
+  Text: Frequency tables
+Detected text with confidence 1.000
+  Text: So far you have looked at small sets of data, which are relatively easy to analyse. Naturally, this is not always the case and you need to consider how to work with a larger set of data. Data set B shows 30 TMA scores recorded by a tutor in the order that the scripts were marked.
+Detected text with confidence 1.000
+  Text: Data set B:
+Detected text with confidence 1.000
+  Text: 86 78 93 89 65 92 84 66 91 90
+Detected text with confidence 1.000
+  Text: 85 87 92 73 90 84 79 60 87 96
+Detected text with confidence 1.000
+  Text: 81 42 56 84 92 53 85 88 74 77
+Detected text with confidence 1.000
+  Text: An array of scores, presented like this is hard to read and to interpret, so you need to rewrite the information in a way that makes it easier to understand.
+Detected text with confidence 1.000
+  Text: First, arrange the 30 scores in (ascending) order of size: 42 53 56 60 65 66 73 74 77 78 79 81 84 84 84 85 85 86 87 87 88 89 90 90 91 92 92 92 93 96
+Detected text with confidence 1.000
+  Text: Now that the data has been arranged in order it is called a distribution.
+Detected text with confidence 1.000
+  Text: If you look at this distribution, you can see that all the scores lie between 42 and 96, and you can find the median. In this case, the median is the mean of the 15 th  and 16 th
+Detected text with confidence 1.000
+  Text: scores (underlined above): (84 + 85)  ÷  2 = 84.5
+Detected text with confidence 1.000
+  Text: In order to find the mean score, you need to add up all the scores and divide by 30. This is a fairly laborious task so you don’t have to do this unless you want to check our answer. The total of all the scores is 2399 and, as there are 30 scores, the mean for this set of data is 80 (to the nearest whole number).
+Detected text with confidence 1.000
+  Text: It is not possible to find the modal score for this set of data as there are two scores that occur three times, 84 and 92.
+Detected text with confidence 1.000
+  Text: Even with the mean and the median for data set B, it is still quite difficult to get a feel for the distribution of these scores. There is one further thing that you can do and that is to group the data into 10-mark intervals.
+Detected text with confidence 1.000
+  Text: Score Number of students (frequency)
+Detected text with confidence 1.000
+  Text: 40–49 1
+Detected text with confidence 1.000
+  Text: 50–59 2
+Detected text with confidence 1.000
+  Text: 60–69 3
+Detected text with confidence 1.000
+  Text: 70–79 5
+Detected text with confidence 1.000
+  Text: 80–89 11
+Detected text with confidence 1.000
+  Text: 90–99 8
+Detected text with confidence 1.000
+  Text: This is called a grouped frequency distribution. It makes the overall pattern of the data more clear but you have now lost information about the individual scores.
+Detected text with confidence 1.000
+  Text: If you now draw a graph using this information, the pattern will be even clearer. Note that, as this data has been grouped into intervals of 10, you should use a histogram to illustrate this data (Figure 11).
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 24 text region(s)
+Text content preview:
+  1. 28
+  2. Frequency tables
+  3. So far you have looked at small sets of data, which are relatively easy to analyse. Naturally, this is not always the case and you need to consider how to work with a larger set of data. Data set B shows 30 TMA scores recorded by a tutor in the order that the scripts were marked.
+  4. Data set B:
+  5. 86 78 93 89 65 92 84 66 91 90
+  6. 85 87 92 73 90 84 79 60 87 96
+  7. 81 42 56 84 92 53 85 88 74 77
+  8. An array of scores, presented like this is hard to read and to interpret, so you need to rewrite the information in a way that makes it easier to understand.
+  9. First, arrange the 30 scores in (ascending) order of size: 42 53 56 60 65 66 73 74 77 78 79 81 84 84 84 85 85 86 87 87 88 89 90 90 91 92 92 92 93 96
+  10. Now that the data has been arranged in order it is called a distribution.
+  ... and 14 more
+
+===== PAGE 31 =====
+Detected text with confidence 1.000
+  Text: 29
+Detected text with confidence 1.000
+  Text: Figure 11 Student TMA scores
+Detected text with confidence 1.000
+  Text: Although there is no modal value for the individual values of data set B, you can now see that there is a modal group or class. This is the group of scores 80–89.
+Detected text with confidence 1.000
+  Text: It is not possible to find the precise value of the median from the frequency distribution or histogram. The best you can do is to identify the group that contains the median by adding up the frequencies of each of the groups until you have included the 15 th  and 16 th
+Detected text with confidence 1.000
+  Text: score. The total of the first four groups is 11 and for the first five groups is 22 so that the 15 th  and 16 th  scores must fall within the fifth group, which is the modal group 80–89.
+Detected text with confidence 1.000
+  Text: From the histogram and frequency distribution, you can see that most of scores fall in the upper two groups, 80–89 and 90–99. However, the value of the mean was 80, which is at the lower end of these groups. This set of values has a small number of rather low scores and these have the effect of pulling down the mean as compared to the median. This effect is similar to that of the large distance walked by one of the group of students affecting the value of the mean in data set A.
+Detected text with confidence 1.000
+  Text: Spread
+Detected text with confidence 1.000
+  Text: Range and inter-quartile range
+Detected text with confidence 1.000
+  Text: So far in this section, you have seen that the mean, median and mode can all give a useful typical value of a set of data. However, there is further information that you can get from a set of data which can help to complete the picture.
+Detected text with confidence 1.000
+  Text: Consider the following two sets of data.
+Detected text with confidence 1.000
+  Text: Data set C: 113, 48, 26, 99, 64 The number of runs scored by a cricket batsman in a 5-week period.
+Detected text with confidence 1.000
+  Text: Data set D: 72, 69, 74, 71, 70 A person’s pulse first thing in the morning, measured over 5 days.
+Detected text with confidence 1.000
+  Text: The mean for data set C is 70 and the mean for the data set D is 71.2.
+Detected text with confidence 1.000
+  Text: ACTIVITY 18
+Detected text with confidence 1.000
+  Text: What do you think is the most striking difference between these two sets of data?
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: You might have said that the values in the first set are quite varied but the values in the second set are all very similar to one another. This is an important difference between the two sets of data.
+Detected text with confidence 1.000
+  Text: It is useful to calculate the range of a set of values.
+Detected text with confidence 1.000
+  Text: The smallest value in data set C is 26 and the largest is 113, so the range is 113 – 26 = 87.
+Detected text with confidence 1.000
+  Text: The smallest value in data set D is 69 and the largest is 74, so the range is 74 – 69 = 5.
+Detected text with confidence 1.000
+  Text: 0
+Detected text with confidence 1.000
+  Text: Number of students
+Detected text with confidence 1.000
+  Text: 2
+Detected text with confidence 1.000
+  Text: 4
+Detected text with confidence 1.000
+  Text: 6
+Detected text with confidence 1.000
+  Text: 8
+Detected text with confidence 1.000
+  Text: 10
+Detected text with confidence 1.000
+  Text: 12
+Detected text with confidence 1.000
+  Text: Score
+Detected text with confidence 1.000
+  Text: 40–49 50–59 60–69 70–79 80–89 90–99
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 30 text region(s)
+Text content preview:
+  1. 29
+  2. Figure 11 Student TMA scores
+  3. Although there is no modal value for the individual values of data set B, you can now see that there is a modal group or class. This is the group of scores 80–89.
+  4. It is not possible to find the precise value of the median from the frequency distribution or histogram. The best you can do is to identify the group that contains the median by adding up the frequencies of each of the groups until you have included the 15 th  and 16 th
+  5. score. The total of the first four groups is 11 and for the first five groups is 22 so that the 15 th  and 16 th  scores must fall within the fifth group, which is the modal group 80–89.
+  6. From the histogram and frequency distribution, you can see that most of scores fall in the upper two groups, 80–89 and 90–99. However, the value of the mean was 80, which is at the lower end of these groups. This set of values has a small number of rather low scores and these have the effect of pulling down the mean as compared to the median. This effect is similar to that of the large distance walked by one of the group of students affecting the value of the mean in data set A.
+  7. Spread
+  8. Range and inter-quartile range
+  9. So far in this section, you have seen that the mean, median and mode can all give a useful typical value of a set of data. However, there is further information that you can get from a set of data which can help to complete the picture.
+  10. Consider the following two sets of data.
+  ... and 20 more
+
+===== PAGE 32 =====
+Detected text with confidence 1.000
+  Text: 30
+Detected text with confidence 1.000
+  Text: The range is easy to calculate and gives you a rough idea of how spread out the values in a set of data are. However, it does need to be treated with caution. The range depends on the two extreme values in a set of data and it is quite possible that one or both of them is untypical of the set.
+Detected text with confidence 1.000
+  Text: ACTIVITY 19
+Detected text with confidence 1.000
+  Text: Here are two sets of data. Which would you say was the more spread out?
+Detected text with confidence 1.000
+  Text: Data set E: 1, 3, 4, 4, 7, 8, 10, 14, 15, 17, 17, 20
+Detected text with confidence 1.000
+  Text: Data set F: 1, 8, 8, 8, 9, 9, 9, 10, 11, 11, 11, 20
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: The range of both these sets of data is 20 – 1 = 19. However, data set E is more spread out than the data set F. Clearly, you need some way of spotting this, especially if you have a large number of values in your set of data.
+Detected text with confidence 1.000
+  Text: In order to get a more accurate picture, you need to calculate a smaller range, nearer to the middle of the distribution, which avoids the extreme values.
+Detected text with confidence 1.000
+  Text: The range to use is based on the quartiles of the distribution and is called the inter- quartile range. You already know how to find the median, which divides the set of values into two equal parts, so you now need to divide each of these two parts into two equal parts to get the quartiles. You might like to think of the quartiles dividing the range into quarters or four parts.
+Detected text with confidence 1.000
+  Text: Consider data set E again:
+Detected text with confidence 1.000
+  Text: 1, 3, 4, 4, 7, 8, 10, 14, 15, 17, 17, 20
+Detected text with confidence 1.000
+  Text: The median of this set of data is the mean of the two underlined numbers: (8 + 10)  ÷  2 = 9.
+Detected text with confidence 1.000
+  Text: You now need to find the median of the first 6 values in the set; this value is (4 + 4)  ÷  2 = 4. The median of the second 6 values is (15 + 17)  ÷  2 = 16.
+Detected text with confidence 1.000
+  Text: Thus, data set E can be divided into four parts by the three quartiles, Q 1 , Q 2  and Q 3 with the second, Q 2 , having the same value as the median. The values used to calculate the quartiles are underlined.
+Detected text with confidence 1.000
+  Text: 1, 3, 4 4, 7, 8 10, 14, 15 17, 17, 20
+Detected text with confidence 1.000
+  Text: Q 1  = 4 Q 2  = 9 Q 3  =16
+Detected text with confidence 1.000
+  Text: Note that medians and quartiles may or may not be equal to one of the data values. You can now calculate the inter-quartile range, Q 3  – Q 1 : 16 – 4 = 12. This gives a measure of the spread of the middle 50% of the data values.
+Detected text with confidence 1.000
+  Text: ACTIVITY 20
+Detected text with confidence 1.000
+  Text: Using data set F, calculate the quartiles and the inter-quartile range.
+Detected text with confidence 1.000
+  Text: Data set F 1, 8, 8, 8, 9, 9, 9, 10, 11, 11, 11, 20
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: The median is (9 + 9)  ÷  2 = 9. The first quartile Q 1  is (8 + 8)  ÷  2 = 8. The third quartile Q 3  is (11 + 11)  ÷  2 = 11. The inter-quartile range for this set of data is 11 – 8 = 3. Again, the values used to calculate the quartiles are underlined.
+Detected text with confidence 1.000
+  Text: 1, 8, 8 8, 9, 9 9, 10, 11 11, 11, 20
+Detected text with confidence 1.000
+  Text: Q 1  = 8 Q 2  = 9 Q 3  =11
+Detected text with confidence 1.000
+  Text: The inter-quartile range is Q 3  – Q 1 : 11 – 8 = 3.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 26 text region(s)
+Text content preview:
+  1. 30
+  2. The range is easy to calculate and gives you a rough idea of how spread out the values in a set of data are. However, it does need to be treated with caution. The range depends on the two extreme values in a set of data and it is quite possible that one or both of them is untypical of the set.
+  3. ACTIVITY 19
+  4. Here are two sets of data. Which would you say was the more spread out?
+  5. Data set E: 1, 3, 4, 4, 7, 8, 10, 14, 15, 17, 17, 20
+  6. Data set F: 1, 8, 8, 8, 9, 9, 9, 10, 11, 11, 11, 20
+  7. Discussion
+  8. The range of both these sets of data is 20 – 1 = 19. However, data set E is more spread out than the data set F. Clearly, you need some way of spotting this, especially if you have a large number of values in your set of data.
+  9. In order to get a more accurate picture, you need to calculate a smaller range, nearer to the middle of the distribution, which avoids the extreme values.
+  10. The range to use is based on the quartiles of the distribution and is called the inter- quartile range. You already know how to find the median, which divides the set of values into two equal parts, so you now need to divide each of these two parts into two equal parts to get the quartiles. You might like to think of the quartiles dividing the range into quarters or four parts.
+  ... and 16 more
+
+===== PAGE 33 =====
+Detected text with confidence 1.000
+  Text: 31
+Detected text with confidence 1.000
+  Text: Although both sets of data have a range of 19, you now know that data set E has an inter-quartile range of 12 and data set F has an inter-quartile range of 3. Since half of the values lie within the inter-quartile range, a value of 12 suggests that the values of data set E might be quite spread out whereas a value of 3 suggests that while half the values of data set F are very close together, some values in this data set are not typical of all the data.
+
+Page Summary:
+- text
+- text
+
+Detected 2 text region(s)
+Text content preview:
+  1. 31
+  2. Although both sets of data have a range of 19, you now know that data set E has an inter-quartile range of 12 and data set F has an inter-quartile range of 3. Since half of the values lie within the inter-quartile range, a value of 12 suggests that the values of data set E might be quite spread out whereas a value of 3 suggests that while half the values of data set F are very close together, some values in this data set are not typical of all the data.
+
+===== PAGE 34 =====
+Detected text with confidence 1.000
+  Text: 32
+Detected text with confidence 1.000
+  Text: 8 Technical glossary
+Detected text with confidence 1.000
+  Text: This glossary is intended to provide a basic explanation of how a number of common mathematical terms are used. Definitions can be very slippery and confusing and at worst can replace one difficult term with a large number of other puzzling concepts. Therefore, where an easy definition is available it is provided here, where this has not been possible an example is used. If you require more detailed or complete definitions, you should refer to one of the very good mathematical dictionaries that are available, or to one or more books listed in the bibliography.
+Detected text with confidence 1.000
+  Text: Approximation : A numerical result given to a required level of accuracy, for example, to the nearest metre.
+Detected text with confidence 1.000
+  Text: Average : The word ‘average’ is often used instead of the word ‘mean’ but it can have other interpretations so it is best to use the appropriate correct term; this is usually ‘mean’, but may be ‘median’ or ‘mode’ (see below).
+Detected text with confidence 1.000
+  Text: Chart : Pictorial representation of data e.g. pie chart, bar chart.
+Detected text with confidence 1.000
+  Text: Continuous data:  Values that cannot be given exactly. This data is usually a measurement like time, height or temperature.
+Detected text with confidence 1.000
+  Text: Data : Items of numerical information, raw facts or statistics collected together for analysis.
+Detected text with confidence 1.000
+  Text: Decimals : A way of expressing numbers using place value, e.g. 0.5 =    =   , 1.75 =      = 1
+Detected text with confidence 1.000
+  Text: Discrete data:  Values that are clearly separated from one another, e.g. shoe sizes or modes of transport.
+Detected text with confidence 1.000
+  Text: Fractions : Parts of a whole number, e.g.   ,   ,      etc.
+Detected text with confidence 1.000
+  Text: Graph : A drawing which depicts the relationship between data or values.
+Detected text with confidence 1.000
+  Text: Inter-quartile range:  The range of the values between the first and third quartile.
+Detected text with confidence 1.000
+  Text: Mean : A typical value of a set of data, which is equal to the sum of the values in the set divided by the number of values in the set.
+Detected text with confidence 1.000
+  Text: Median : The middle point of a set of values arranged in ascending or descending order.
+Detected text with confidence 1.000
+  Text: Mode : The most common value in a set of data.
+Detected text with confidence 1.000
+  Text: Percentage : A proportion of a hundred parts, e.g. 75% =
+Detected text with confidence 1.000
+  Text: Quartile:  Each of the three values that divide a set of data into four equal groups.
+Detected text with confidence 1.000
+  Text: Ratio : A comparison of one quantity with another.
+Detected text with confidence 1.000
+  Text: Scale : A series of marks at regular intervals on a line used for measuring, e.g. the divisions on the axis of a graph or the degree markings on a thermometer.
+Detected text with confidence 1.000
+  Text: Value : A numerical amount.
+Detected text with confidence 1.000
+  Text: 5 10
+Detected text with confidence 1.000
+  Text: 37 100
+Detected text with confidence 1.000
+  Text: 1 2 175 100
+Detected text with confidence 1.000
+  Text: 3 4
+Detected text with confidence 1.000
+  Text: 1 2
+Detected text with confidence 1.000
+  Text: 3 4
+Detected text with confidence 1.000
+  Text: 175 100
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 28 text region(s)
+Text content preview:
+  1. 32
+  2. 8 Technical glossary
+  3. This glossary is intended to provide a basic explanation of how a number of common mathematical terms are used. Definitions can be very slippery and confusing and at worst can replace one difficult term with a large number of other puzzling concepts. Therefore, where an easy definition is available it is provided here, where this has not been possible an example is used. If you require more detailed or complete definitions, you should refer to one of the very good mathematical dictionaries that are available, or to one or more books listed in the bibliography.
+  4. Approximation : A numerical result given to a required level of accuracy, for example, to the nearest metre.
+  5. Average : The word ‘average’ is often used instead of the word ‘mean’ but it can have other interpretations so it is best to use the appropriate correct term; this is usually ‘mean’, but may be ‘median’ or ‘mode’ (see below).
+  6. Chart : Pictorial representation of data e.g. pie chart, bar chart.
+  7. Continuous data:  Values that cannot be given exactly. This data is usually a measurement like time, height or temperature.
+  8. Data : Items of numerical information, raw facts or statistics collected together for analysis.
+  9. Decimals : A way of expressing numbers using place value, e.g. 0.5 =    =   , 1.75 =      = 1
+  10. Discrete data:  Values that are clearly separated from one another, e.g. shoe sizes or modes of transport.
+  ... and 18 more
+
+===== PAGE 35 =====
+Detected text with confidence 1.000
+  Text: 33
+Detected text with confidence 1.000
+  Text: 9 Further reading and sources of help
+Detected text with confidence 1.000
+  Text: Where to get more help with using and interpreting tables, graphs, percentages, and with other aspects of numerical work.
+Detected text with confidence 1.000
+  Text: Further reading
+Detected text with confidence 1.000
+  Text: I * The Good Study Guide  by Andrew Northedge, published by The Open University, 1990, ISBN 0 7492 00448. Chapter 4 is entitled ‘Working with numbers’ Other chapters are entitled: ‘Reading and note taking’, ‘Other ways of studying’, ‘What is good writing?’, ‘How to write essays’, ‘Preparing for examinations’.
+Detected text with confidence 1.000
+  Text: I The Sciences Good Study Guide  by Andrew Northedge, Jeff Thomas, Andrew Lane, Alice Peasgood, published by The Open University, 1997, ISBN 0 7492 3411 3. More mathematical and science-based than  The Good Study Guide . Chapter titles are: ‘Getting started’, ‘Reading and making notes’, ‘Working with diagrams’, ‘Learning and using mathematics’, ‘Working with numbers and symbols’, ‘Different ways of studying’, ‘Studying with a computer’, ‘Observing and experimenting’, ‘Writing and tackling examinations’. There are also 100 pages of Maths Help on: calculations; negative numbers; fractions; decimals; percentages, approximations and uncertainties; powers and roots; scientific notation; formulas and algebra; interpreting and drawing graphs; perimeters, areas and volumes.
+Detected text with confidence 1.000
+  Text: I * Breakthrough to Mathematics, Science and Technology  (K507) – only available from the Open University. Each module refers to  The Sciences Good Study Guide . Module 1, entitled   ‘Thinking about measurement’, looks at mathematics in a variety of contexts, e.g. in the kitchen, on the road, in the factory, in the natural world. Module 4, entitled ‘Exploring pattern’, looks at geometrical and numerical patterns using everyday examples. The other four modules in the series have a greater emphasis on science or technology than on mathematics.
+Detected text with confidence 1.000
+  Text: I * Openings  (Y003) – a pre-university course of two modules, ‘Our living environment’ and ‘Thinking about measurement’, from the Breakthrough series. The course lasts for 14 weeks and involves 6–8 hours study per week. There are no tutorials but your tutor is available to provide feedback by phone. The course is presented four times a year.
+Detected text with confidence 1.000
+  Text: I * Teach yourself basic mathematics  by Alan Graham, published by Hodder and Stoughton, London, 1995, ISBN 0 340 64418 4. A book aimed at a more general (i.e. non-OU) audience in two parts entitled ‘Understanding the basics’ and ‘Maths in action’.
+Detected text with confidence 1.000
+  Text: I Countdown to mathematics  Volume 1 by Lynne Graham and David Sargent, published by Addison-Wesley, Slough, 1981, ISBN 0 201 13730 5. This is a useful next stage after any of the above and includes an introduction to algebra.
+Detected text with confidence 1.000
+  Text: I Investigating Statistics: A Beginner’s Guide  by Alan Graham, published by Hodder and Stoughton, London, 1990, ISBN 0 340 49311 9. This is a more thorough introduction to dealing with data and statistics.
+Detected text with confidence 1.000
+  Text: I Teach Yourself Statistics  by Alan Graham, published by Hodder and Stoughton, London, 1999, ISBN 0 340 75358 7. This book presents the basic ideas and techniques of this branch of mathematics clearly and simply.
+Detected text with confidence 1.000
+  Text: I Statistics without tears  by Derek Rowntree, published by Penguin, Harmondsworth, 1981, ISBN 0 14 013632 0. This book is intended to support those people with no previous background in statistics, who need statistical understanding for part of a course that they are studying.
+Detected text with confidence 1.000
+  Text: I The MBA Handbook, Study Skills for Managers  by Sheila Cameron, 3rd edition, published by Pitman Publishing, 1997, ISBN 0 273 62812 7. Chapter 13, ‘Using numbers’ introduces the use of number in a management context.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 14 text region(s)
+Text content preview:
+  1. 33
+  2. 9 Further reading and sources of help
+  3. Where to get more help with using and interpreting tables, graphs, percentages, and with other aspects of numerical work.
+  4. Further reading
+  5. I * The Good Study Guide  by Andrew Northedge, published by The Open University, 1990, ISBN 0 7492 00448. Chapter 4 is entitled ‘Working with numbers’ Other chapters are entitled: ‘Reading and note taking’, ‘Other ways of studying’, ‘What is good writing?’, ‘How to write essays’, ‘Preparing for examinations’.
+  6. I The Sciences Good Study Guide  by Andrew Northedge, Jeff Thomas, Andrew Lane, Alice Peasgood, published by The Open University, 1997, ISBN 0 7492 3411 3. More mathematical and science-based than  The Good Study Guide . Chapter titles are: ‘Getting started’, ‘Reading and making notes’, ‘Working with diagrams’, ‘Learning and using mathematics’, ‘Working with numbers and symbols’, ‘Different ways of studying’, ‘Studying with a computer’, ‘Observing and experimenting’, ‘Writing and tackling examinations’. There are also 100 pages of Maths Help on: calculations; negative numbers; fractions; decimals; percentages, approximations and uncertainties; powers and roots; scientific notation; formulas and algebra; interpreting and drawing graphs; perimeters, areas and volumes.
+  7. I * Breakthrough to Mathematics, Science and Technology  (K507) – only available from the Open University. Each module refers to  The Sciences Good Study Guide . Module 1, entitled   ‘Thinking about measurement’, looks at mathematics in a variety of contexts, e.g. in the kitchen, on the road, in the factory, in the natural world. Module 4, entitled ‘Exploring pattern’, looks at geometrical and numerical patterns using everyday examples. The other four modules in the series have a greater emphasis on science or technology than on mathematics.
+  8. I * Openings  (Y003) – a pre-university course of two modules, ‘Our living environment’ and ‘Thinking about measurement’, from the Breakthrough series. The course lasts for 14 weeks and involves 6–8 hours study per week. There are no tutorials but your tutor is available to provide feedback by phone. The course is presented four times a year.
+  9. I * Teach yourself basic mathematics  by Alan Graham, published by Hodder and Stoughton, London, 1995, ISBN 0 340 64418 4. A book aimed at a more general (i.e. non-OU) audience in two parts entitled ‘Understanding the basics’ and ‘Maths in action’.
+  10. I Countdown to mathematics  Volume 1 by Lynne Graham and David Sargent, published by Addison-Wesley, Slough, 1981, ISBN 0 201 13730 5. This is a useful next stage after any of the above and includes an introduction to algebra.
+  ... and 4 more
+
+===== PAGE 36 =====
+Detected text with confidence 1.000
+  Text: 34
+Detected text with confidence 1.000
+  Text: I Open Mathematics  (MU120) – Open University course that comprehensively covers mathematics topics. This course assumes you are already reasonably confident with the material covered by any of the books marked  *  or by Module 1 of  Breakthrough to Mathematics, Science and Technology . The course has been studied successfully by many students whose primary interest lies in the humanities or social sciences.
+Detected text with confidence 1.000
+  Text: Sources of help
+Detected text with confidence 1.000
+  Text: The Open University
+Detected text with confidence 1.000
+  Text: Your local Regional Centre may know of local courses that take place in its region. For example, some ‘Back to Study’ courses have a mathematical element to them.
+Detected text with confidence 1.000
+  Text: Local colleges and schools
+Detected text with confidence 1.000
+  Text: The local newspaper or your local library are your sources of reference here. Nowadays, most schools and colleges have evening or daytime courses that are open to adult learners. Many of them will have an advice point, so that you can telephone or drop in to discuss what you are looking for. Many will have an open learning centre where self-assessment tests and open learning materials are available.
+Detected text with confidence 1.000
+  Text: Learn Direct
+Detected text with confidence 1.000
+  Text: This is a telephone line that was set up to help adults to find out about local provision. The number is 0800 100 900. Lines are open from 9 a.m. to 9 p.m. Monday to Friday, 9 a.m. to 12 noon on Saturdays. Calls are free and you can ring as many times as you like. There is also a comprehensive website at http://www.learndirect.co.uk/
+Detected text with confidence 1.000
+  Text: The University for Industry has a website at http://www.ufiltd.co.uk/, but this is now largely merged with the Learn Direct work.
+Detected text with confidence 1.000
+  Text: Scottish Learning Network
+Detected text with confidence 1.000
+  Text: The Scottish Learning Network at http://www.scottish-learning-network.co.uk/ is a gateway to information, guidance, assessment and on-line education and training opportunities in Scotland.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 12 text region(s)
+Text content preview:
+  1. 34
+  2. I Open Mathematics  (MU120) – Open University course that comprehensively covers mathematics topics. This course assumes you are already reasonably confident with the material covered by any of the books marked  *  or by Module 1 of  Breakthrough to Mathematics, Science and Technology . The course has been studied successfully by many students whose primary interest lies in the humanities or social sciences.
+  3. Sources of help
+  4. The Open University
+  5. Your local Regional Centre may know of local courses that take place in its region. For example, some ‘Back to Study’ courses have a mathematical element to them.
+  6. Local colleges and schools
+  7. The local newspaper or your local library are your sources of reference here. Nowadays, most schools and colleges have evening or daytime courses that are open to adult learners. Many of them will have an advice point, so that you can telephone or drop in to discuss what you are looking for. Many will have an open learning centre where self-assessment tests and open learning materials are available.
+  8. Learn Direct
+  9. This is a telephone line that was set up to help adults to find out about local provision. The number is 0800 100 900. Lines are open from 9 a.m. to 9 p.m. Monday to Friday, 9 a.m. to 12 noon on Saturdays. Calls are free and you can ring as many times as you like. There is also a comprehensive website at http://www.learndirect.co.uk/
+  10. The University for Industry has a website at http://www.ufiltd.co.uk/, but this is now largely merged with the Learn Direct work.
+  ... and 2 more
+
+===== PAGE 37 =====
+Detected text with confidence 1.000
+  Text: 35
+Detected text with confidence 1.000
+  Text: 10 Discussions to activities
+Detected text with confidence 1.000
+  Text: ACTIVITY 4
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: 1 Decide on a clear title. ‘Measurement of pulse rates for three volunteers on (date)’.
+Detected text with confidence 1.000
+  Text: 2 Collect the data. You will have three sets of ten measurements, one each for Person A, Person B and Person C.
+Detected text with confidence 1.000
+  Text: 3 Decide on the data to be presented. You will be able to present all the data here, as there will be enough space.
+Detected text with confidence 1.000
+  Text: 4 Decide on the total number of rows and columns. There will be eleven rows, one for the column headings and ten for the measurements. There will be a column for the number of the measurement, and then one each for Persons A, B and C. Therefore, there will be four columns in all.
+Detected text with confidence 1.000
+  Text: 5 Decide on the row and column headings. Column headings: ‘Measurement number’, ‘Person A’, ‘Person B’, and ‘Person C’; rows will be numbered from 1 to 10.
+Detected text with confidence 1.000
+  Text: 6 Draw the table outline.
+Detected text with confidence 1.000
+  Text: Measurement of pulse rates for three volunteers on (date)
+Detected text with confidence 1.000
+  Text: Measurement number Person A Person B Person C
+Detected text with confidence 1.000
+  Text: 1
+Detected text with confidence 1.000
+  Text: 2
+Detected text with confidence 1.000
+  Text: 3
+Detected text with confidence 1.000
+  Text: 4
+Detected text with confidence 1.000
+  Text: 5
+Detected text with confidence 1.000
+  Text: 6
+Detected text with confidence 1.000
+  Text: 7
+Detected text with confidence 1.000
+  Text: 8
+Detected text with confidence 1.000
+  Text: 9
+Detected text with confidence 1.000
+  Text: 10
+Detected text with confidence 1.000
+  Text: ACTIVITY 6
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: 1 Collect the data. You have the data in the table, and you wish to show total turnover against time.
+Detected text with confidence 1.000
+  Text: 2 Decide on a clear title. In this case, the heading of Table 2 seems to be suitable.
+Detected text with confidence 1.000
+  Text: 3 Decide on the values that you wish to show on the horizontal axis and the vertical axis. The independent variable in this case is time, so you need to plot it on the horizontal axis. As the data in Table 2 is in months, use these for the graph. The dependent value is the total turnover, so you need to plot it on the vertical axis, in £ billion. Remember to label the axes.
+Detected text with confidence 1.000
+  Text: 4 Decide on the scale. You should use months on the horizontal axis in both line graphs. In the first line graph, you should start the vertical axis at 6.5, just below the minimum value; in the second line graph, you should start the vertical axis at zero.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 28 text region(s)
+Text content preview:
+  1. 35
+  2. 10 Discussions to activities
+  3. ACTIVITY 4
+  4. Discussion
+  5. 1 Decide on a clear title. ‘Measurement of pulse rates for three volunteers on (date)’.
+  6. 2 Collect the data. You will have three sets of ten measurements, one each for Person A, Person B and Person C.
+  7. 3 Decide on the data to be presented. You will be able to present all the data here, as there will be enough space.
+  8. 4 Decide on the total number of rows and columns. There will be eleven rows, one for the column headings and ten for the measurements. There will be a column for the number of the measurement, and then one each for Persons A, B and C. Therefore, there will be four columns in all.
+  9. 5 Decide on the row and column headings. Column headings: ‘Measurement number’, ‘Person A’, ‘Person B’, and ‘Person C’; rows will be numbered from 1 to 10.
+  10. 6 Draw the table outline.
+  ... and 18 more
+
+===== PAGE 38 =====
+Detected text with confidence 1.000
+  Text: 36
+Detected text with confidence 1.000
+  Text: 5 Plot the graph. Using 6.5 as the starting point on the vertical axis, your graph should look like Figure 12.
+Detected text with confidence 1.000
+  Text: Figure 12 Total engineering turnover figures at current prices (£ billion) Using zero as the starting point on the vertical axis, your graph should look like Figure 13.
+Detected text with confidence 1.000
+  Text: Figure 13 Total engineering turnover figures at current prices (£ billion)
+Detected text with confidence 1.000
+  Text: ACTIVITY 7
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: The obvious difference is that change between the months seems to be much greater in the graph where the vertical axis starts at £6.5 billion. This is because the total scale on the vertical axis is much smaller than in the second graph, where the vertical axis starts at 0. If you wished to use the line graph to show that turnover is fluctuating strongly, you might prefer to use the first graph, whereas if you wished to suggest that the fluctuations were not overly strong, you might prefer the second graph.
+Detected text with confidence 1.000
+  Text: Take a look around you at the line graphs (and other graphs and diagrams) that you see, and notice how many of them have a particular emphasis because of a misleading use of scale.
+Detected text with confidence 1.000
+  Text: ACTIVITY 9
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: 1 Decide on a clear title. The title of this bar chart can be the same as that of Table 5 ‘Attendance at cultural events in Great Britain, 1993–94’.
+Detected text with confidence 1.000
+  Text: 2 Identify how many bars are needed. There are eight categories listed in Table 5, so you need eight bars. We have chosen to draw this bar chart with horizontal bars as this makes it easier to read the different types of cultural event.
+Detected text with confidence 1.000
+  Text: £ billion
+Detected text with confidence 1.000
+  Text: 6.5
+Detected text with confidence 1.000
+  Text: 7.0
+Detected text with confidence 1.000
+  Text: 7.5
+Detected text with confidence 1.000
+  Text: 8.0
+Detected text with confidence 1.000
+  Text: 8.5
+Detected text with confidence 1.000
+  Text: Months (1999)
+Detected text with confidence 1.000
+  Text: June July Aug Sept Nov Oct
+Detected text with confidence 1.000
+  Text: £ billion
+Detected text with confidence 1.000
+  Text: 0
+Detected text with confidence 1.000
+  Text: 2
+Detected text with confidence 1.000
+  Text: 4
+Detected text with confidence 1.000
+  Text: 6
+Detected text with confidence 1.000
+  Text: 8
+Detected text with confidence 1.000
+  Text: Months (1999)
+Detected text with confidence 1.000
+  Text: June July Aug Sept Nov Oct
+Detected text with confidence 1.000
+  Text: 10
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 3
+
+  Segment 1:
+    Color: White (#d2d2d2)
+    Percentage: 55.0%
+    Pixels: 302
+
+  Segment 2:
+    Color: Gray (#b4b4b4)
+    Percentage: 43.7%
+    Pixels: 240
+
+  Segment 3:
+    Color: Gray (#969696)
+    Percentage: 1.1%
+    Pixels: 6
+
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 7
+
+  Segment 1:
+    Color: Gray (#b4b4b4)
+    Percentage: 38.9%
+    Pixels: 218
+
+  Segment 2:
+    Color: White (#d2d2d2)
+    Percentage: 37.1%
+    Pixels: 208
+
+  Segment 3:
+    Color: Black (#1e1e1e)
+    Percentage: 7.8%
+    Pixels: 44
+
+  Segment 4:
+    Color: Mixed (#3c3c3c)
+    Percentage: 3.9%
+    Pixels: 22
+
+  Segment 5:
+    Color: Gray (#787878)
+    Percentage: 3.7%
+    Pixels: 21
+
+  Segment 6:
+    Color: Gray (#969696)
+    Percentage: 3.6%
+    Pixels: 20
+
+  Segment 7:
+    Color: Mixed (#5a5a5a)
+    Percentage: 3.6%
+    Pixels: 20
+
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- figure → pie_chart
+- figure → pie_chart
+
+Detected 29 text region(s)
+Text content preview:
+  1. 36
+  2. 5 Plot the graph. Using 6.5 as the starting point on the vertical axis, your graph should look like Figure 12.
+  3. Figure 12 Total engineering turnover figures at current prices (£ billion) Using zero as the starting point on the vertical axis, your graph should look like Figure 13.
+  4. Figure 13 Total engineering turnover figures at current prices (£ billion)
+  5. ACTIVITY 7
+  6. Discussion
+  7. The obvious difference is that change between the months seems to be much greater in the graph where the vertical axis starts at £6.5 billion. This is because the total scale on the vertical axis is much smaller than in the second graph, where the vertical axis starts at 0. If you wished to use the line graph to show that turnover is fluctuating strongly, you might prefer to use the first graph, whereas if you wished to suggest that the fluctuations were not overly strong, you might prefer the second graph.
+  8. Take a look around you at the line graphs (and other graphs and diagrams) that you see, and notice how many of them have a particular emphasis because of a misleading use of scale.
+  9. ACTIVITY 9
+  10. Discussion
+  ... and 19 more
+
+===== PAGE 39 =====
+Detected text with confidence 1.000
+  Text: 37
+Detected text with confidence 1.000
+  Text: 3 Identify the scale you need for the other axis. The largest percentage is 50% and the smallest is 3%, so the scale on the horizontal axis could go from 0 to 60 in steps of 5.
+Detected text with confidence 1.000
+  Text: 4 Draw and label the two axes. The horizontal axis should be labelled ‘Percentage of adult population’ but the vertical axis probably doesn’t need a label, as the categories are self-explanatory.
+Detected text with confidence 1.000
+  Text: 5 Add the bars. The bars for the categories can be given in the order listed or you could put them in order of popularity. Your bar chart should look like Figure 14.
+Detected text with confidence 1.000
+  Text: Figure 14 Attendance at cultural events in Great Britain, 1993–94
+Detected text with confidence 1.000
+  Text: ACTIVITY 13
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: 1 The title of this histogram is not as obvious as you might think. You could go for ‘Number of live births by age of the mother in the UK in 1997’ or ‘Age-specific birth rates in the UK in 1997’. We chose ‘Live birth rates in the UK in 1997’.
+Detected text with confidence 1.000
+  Text: 2 There are six intervals, each spanning 5 years, which means that each of the six necessary rectangles should be the same width. Note, for example, that the 15–19 interval includes those mothers who have just turned 15 up to those who are about to turn 20.
+Detected text with confidence 1.000
+  Text: 3 The largest number of live births per 1000 women is 104 and the smallest is 7. This would suggest a scale that goes from 0 to 110 in steps of 10.
+Detected text with confidence 1.000
+  Text: 4 The axes should both be long enough for the chart to be easily read. The longer the vertical axis, the more accurately the height of the rectangles can be judged. The horizontal axis should be labelled ‘Age group of mother in years’ and the vertical axis, ‘Live births per 1000 women’.
+Detected text with confidence 1.000
+  Text: 5 The bars should be in order of ascending age. Your histogram should look like Figure 15.
+Detected text with confidence 1.000
+  Text: 0
+Detected text with confidence 1.000
+  Text: Percentage of adult population
+Detected text with confidence 1.000
+  Text: plays
+Detected text with confidence 1.000
+  Text: ballet
+Detected text with confidence 1.000
+  Text: contemporary dance
+Detected text with confidence 1.000
+  Text: opera
+Detected text with confidence 1.000
+  Text: classical music
+Detected text with confidence 1.000
+  Text: jazz
+Detected text with confidence 1.000
+  Text: art gallery
+Detected text with confidence 1.000
+  Text: cinema
+Detected text with confidence 1.000
+  Text: 5 10 15 20 25 30 35 40 45 50 55 60
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 6
+
+  Segment 1:
+    Color: Gray (#b4d2d2)
+    Percentage: 68.1%
+    Pixels: 6764
+
+  Segment 2:
+    Color: Gray (#b4b4b4)
+    Percentage: 18.0%
+    Pixels: 1787
+
+  Segment 3:
+    Color: Gray (#969696)
+    Percentage: 4.8%
+    Pixels: 478
+
+  Segment 4:
+    Color: Gray (#787878)
+    Percentage: 4.1%
+    Pixels: 407
+
+  Segment 5:
+    Color: Mixed (#3c3c3c)
+    Percentage: 2.4%
+    Pixels: 237
+
+  Segment 6:
+    Color: Mixed (#5a5a5a)
+    Percentage: 1.1%
+    Pixels: 108
+
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- figure → pie_chart
+
+Detected 23 text region(s)
+Text content preview:
+  1. 37
+  2. 3 Identify the scale you need for the other axis. The largest percentage is 50% and the smallest is 3%, so the scale on the horizontal axis could go from 0 to 60 in steps of 5.
+  3. 4 Draw and label the two axes. The horizontal axis should be labelled ‘Percentage of adult population’ but the vertical axis probably doesn’t need a label, as the categories are self-explanatory.
+  4. 5 Add the bars. The bars for the categories can be given in the order listed or you could put them in order of popularity. Your bar chart should look like Figure 14.
+  5. Figure 14 Attendance at cultural events in Great Britain, 1993–94
+  6. ACTIVITY 13
+  7. Discussion
+  8. 1 The title of this histogram is not as obvious as you might think. You could go for ‘Number of live births by age of the mother in the UK in 1997’ or ‘Age-specific birth rates in the UK in 1997’. We chose ‘Live birth rates in the UK in 1997’.
+  9. 2 There are six intervals, each spanning 5 years, which means that each of the six necessary rectangles should be the same width. Note, for example, that the 15–19 interval includes those mothers who have just turned 15 up to those who are about to turn 20.
+  10. 3 The largest number of live births per 1000 women is 104 and the smallest is 7. This would suggest a scale that goes from 0 to 110 in steps of 10.
+  ... and 13 more
+
+===== PAGE 40 =====
+Detected text with confidence 1.000
+  Text: 38
+Detected text with confidence 1.000
+  Text: Figure 15 Live birth rates in the UK in 1997
+Detected text with confidence 1.000
+  Text: ACTIVITY 15
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: It shows the proportions of the population of Illinois by four different races. It gives a clear picture that the biggest racial group is Caucasian, and that there were only relatively small numbers of Native Americans in Illinois in 1992. However, remember that this data is in thousands of people, and the total population is 11 614 000 people. The actual number of Native Americans is 25 000; don’t be misled by the fact that the number looks small in comparison to the others in the pie chart.
+Detected text with confidence 1.000
+  Text: ACTIVITY 16
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: 1 Collect the data so the number per category can be counted. The 1998 data are shown in Table 12.
+Detected text with confidence 1.000
+  Text: Table 12 Consumer price indices housing 1998 weights
+Detected text with confidence 1.000
+  Text: Consumer price index Weight 1998
+Detected text with confidence 1.000
+  Text: housing 197
+Detected text with confidence 1.000
+  Text: rent 47
+Detected text with confidence 1.000
+  Text: MIPS 45
+Detected text with confidence 1.000
+  Text: Council Tax and rates 30
+Detected text with confidence 1.000
+  Text: water and other charges 12
+Detected text with confidence 1.000
+  Text: repairs and maintenance charges 10
+Detected text with confidence 1.000
+  Text: DIY materials 14
+Detected text with confidence 1.000
+  Text: dwelling insurance and ground rent 7
+Detected text with confidence 1.000
+  Text: house depreciation 32
+Detected text with confidence 1.000
+  Text: The title can be derived from the heading of Table 12  and the question. Hence, ‘Consumer price indices housing 1998 weights’.
+Detected text with confidence 1.000
+  Text: 2 Decide on a clear title.
+Detected text with confidence 1.000
+  Text: 0
+Detected text with confidence 1.000
+  Text: Live births per 1000 women
+Detected text with confidence 1.000
+  Text: 10
+Detected text with confidence 1.000
+  Text: 20
+Detected text with confidence 1.000
+  Text: 30
+Detected text with confidence 1.000
+  Text: 40
+Detected text with confidence 1.000
+  Text: 50
+Detected text with confidence 1.000
+  Text: 60
+Detected text with confidence 1.000
+  Text: 70
+Detected text with confidence 1.000
+  Text: 80
+Detected text with confidence 1.000
+  Text: 90
+Detected text with confidence 1.000
+  Text: 100
+Detected text with confidence 1.000
+  Text: 110
+Detected text with confidence 1.000
+  Text: 15–19 20–24 25–29 30–34 35–39 40–44
+Detected text with confidence 1.000
+  Text: Age group of mother in years
+Detected figure with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- figure → bar_chart
+
+Detected 36 text region(s)
+Text content preview:
+  1. 38
+  2. Figure 15 Live birth rates in the UK in 1997
+  3. ACTIVITY 15
+  4. Discussion
+  5. It shows the proportions of the population of Illinois by four different races. It gives a clear picture that the biggest racial group is Caucasian, and that there were only relatively small numbers of Native Americans in Illinois in 1992. However, remember that this data is in thousands of people, and the total population is 11 614 000 people. The actual number of Native Americans is 25 000; don’t be misled by the fact that the number looks small in comparison to the others in the pie chart.
+  6. ACTIVITY 16
+  7. Discussion
+  8. 1 Collect the data so the number per category can be counted. The 1998 data are shown in Table 12.
+  9. Table 12 Consumer price indices housing 1998 weights
+  10. Consumer price index Weight 1998
+  ... and 26 more
+
+===== PAGE 41 =====
+Detected text with confidence 1.000
+  Text: 39
+Detected text with confidence 1.000
+  Text: 3 Decide on the total number of categories. There are eight categories (the ‘housing’ row shows the total of the categories). This is a good number of groups for a pie chart as too many groups make the chart hard to follow.
+Detected text with confidence 1.000
+  Text: 4 Calculate the degree share in each category. Table 13 shows degree share in each category (the row ‘housing’ has been removed as it is not a category).
+Detected text with confidence 1.000
+  Text: Table 13 Consumer price indices housing 1998 weights
+Detected text with confidence 1.000
+  Text: Consumer price index Weight 1998 Degree (to nearest whole number)
+Detected text with confidence 1.000
+  Text: rent 47 86
+Detected text with confidence 1.000
+  Text: MIPS 45 82
+Detected text with confidence 1.000
+  Text: Council Tax and rates 30 55
+Detected text with confidence 1.000
+  Text: water and other charges 12 22
+Detected text with confidence 1.000
+  Text: repairs and maintenance charges 10 18
+Detected text with confidence 1.000
+  Text: DIY materials 14 26
+Detected text with confidence 1.000
+  Text: dwelling insurance and ground rent 7 13
+Detected text with confidence 1.000
+  Text: house depreciation 32 58
+Detected text with confidence 1.000
+  Text: total degrees 360
+Detected text with confidence 1.000
+  Text: For clarity, we have given the degree share to the nearest whole number, but you may, on occasion, be required to use greater accuracy and give the figures to a number of decimal places.
+Detected text with confidence 1.000
+  Text: 5 Make a final check that the number of degrees adds up to 360, then draw the pie chart. Your pie chart should look like Figure 16. Note that the inclusion of percentages by each segment makes the pie chart clearer for the reader.
+Detected text with confidence 1.000
+  Text: Figure 16 Consumer price indices housing 1998 weights
+Detected text with confidence 1.000
+  Text: rent 24%
+Detected text with confidence 1.000
+  Text: MIPS 23%
+Detected text with confidence 1.000
+  Text: Council Tax and rates 15%
+Detected text with confidence 1.000
+  Text: water and other charges 6%
+Detected text with confidence 1.000
+  Text: repairs and maintenance charges 5%
+Detected text with confidence 1.000
+  Text: DIY materials 7%
+Detected text with confidence 1.000
+  Text: dwelling insurance and ground rent 4%
+Detected text with confidence 1.000
+  Text: house depreciation 16%
+Detected figure with confidence 0.700
+Detected figure with confidence 0.700
+Detected figure with confidence 0.700
+Detected figure with confidence 0.700
+Detected figure with confidence 0.700
+Detected figure with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- figure → figure
+- figure → figure
+- figure → line_chart
+- figure → figure
+- figure → figure
+- figure → figure
+
+Detected 25 text region(s)
+Text content preview:
+  1. 39
+  2. 3 Decide on the total number of categories. There are eight categories (the ‘housing’ row shows the total of the categories). This is a good number of groups for a pie chart as too many groups make the chart hard to follow.
+  3. 4 Calculate the degree share in each category. Table 13 shows degree share in each category (the row ‘housing’ has been removed as it is not a category).
+  4. Table 13 Consumer price indices housing 1998 weights
+  5. Consumer price index Weight 1998 Degree (to nearest whole number)
+  6. rent 47 86
+  7. MIPS 45 82
+  8. Council Tax and rates 30 55
+  9. water and other charges 12 22
+  10. repairs and maintenance charges 10 18
+  ... and 15 more
+
+===== PAGE 42 =====
+Detected text with confidence 1.000
+  Text: 40
+Detected text with confidence 1.000
+  Text: ACTIVITY 17
+Detected text with confidence 1.000
+  Text: Discussion
+Detected text with confidence 1.000
+  Text: Arranging the 15 values in ascending order gives:
+Detected text with confidence 1.000
+  Text: 0, 0, 1, 2, 3, 3, 5, 5, 6, 6, 6, 7, 8, 9, 12
+Detected text with confidence 1.000
+  Text: The mean (total of all the hours divided by 15) = 72  ÷  15 = 4.9 hours.
+Detected text with confidence 1.000
+  Text: The median (here the median is the 8 th  value) = 5 hours.
+Detected text with confidence 1.000
+  Text: The mode (the value which appears most frequently in the set of numbers) = 6 hours.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 8 text region(s)
+Text content preview:
+  1. 40
+  2. ACTIVITY 17
+  3. Discussion
+  4. Arranging the 15 values in ascending order gives:
+  5. 0, 0, 1, 2, 3, 3, 5, 5, 6, 6, 6, 7, 8, 9, 12
+  6. The mean (total of all the hours divided by 15) = 72  ÷  15 = 4.9 hours.
+  7. The median (here the median is the 8 th  value) = 5 hours.
+  8. The mode (the value which appears most frequently in the set of numbers) = 6 hours.
+
+===== PAGE 43 =====
+Detected text with confidence 1.000
+  Text: A glossary of Open University terminology
+Detected text with confidence 1.000
+  Text: Assignment Booklet A booklet that sets out the pieces of assessed work that you have to complete during the course.
+Detected text with confidence 1.000
+  Text: Block A unified section of the course material comprising print materials, cassettes etc.
+Detected text with confidence 1.000
+  Text: CMA A computer-marked assignment that you complete on a special form and send direct to Walton Hall for marking.
+Detected text with confidence 1.000
+  Text: Course Guide/Study Guide A booklet that guides you through the various components of your course and shows how they fit together. It might also include some ideas about studying and study skills.
+Detected text with confidence 1.000
+  Text: Course team The group of people who produced the course. They include academic, secretarial, design, broadcasting and editorial staff.
+Detected text with confidence 1.000
+  Text: Credit transfer If you have successfully completed some study at higher education level you may be able to count it towards your OU qualification by transferring a number of credit points from this study.
+Detected text with confidence 1.000
+  Text: Cut-off date The date by which your assignments have to reach your tutor (TMAs) or Walton Hall (CMAs).
+Detected text with confidence 1.000
+  Text: Examination At the end of most courses, there is a three-hour written examination that you take at an examination centre.
+Detected text with confidence 1.000
+  Text: Financial award There is a Financial Award Fund from which you may be given financial help if you are unable to pay your course fees yourself.
+Detected text with confidence 1.000
+  Text: FirstClass An electronic-mail and computer-conferencing system used by many OU students and tutors.
+Detected text with confidence 1.000
+  Text: Meeting your Needs This booklet is sent to you if you declared a disability on your registration form. It outlines the support the Open University can offer.
+Detected text with confidence 1.000
+  Text: OUSA The Open University Students Association; all students are automatically members.
+Detected text with confidence 1.000
+  Text: OUSBA Open University Student Budget Account; a means of spreading your fee payments across the year by paying in instalments.
+Detected text with confidence 1.000
+  Text: Personal identifier The number (e.g. R1234567) that you are given when you enrol with the Open University and which remains your personal reference number.
+Detected text with confidence 1.000
+  Text: Project Some courses have extended pieces of work that carry a higher number of marks towards your assessment or are part of your examination work.
+Detected text with confidence 1.000
+  Text: PT3 A self-carboned form that you send to your tutor with your completed assignment. Your tutor will use it to give you a mark and provide helpful feedback and suggestions for development.
+Detected text with confidence 1.000
+  Text: Regional Centre One of thirteen main centres throughout the UK that provide educational and administrative services in the regions.
+Detected text with confidence 1.000
+  Text: Residential school A residential school organized by the OU, held at a conventional university site where you participate in a programme of academic activities concerned with your course.
+Detected text with confidence 1.000
+  Text: Self-help group Informal group of students who get together or keep in touch by phone to offer mutual support.
+Detected text with confidence 1.000
+  Text: Staff Tutor/Regional Manager A regional academic member of a particular faculty who is responsible for the academic programme for a number of courses, including the appointment and supervision of tutors.
+Detected text with confidence 1.000
+  Text: Student Services Staff within the Regional Centre and at Walton Hall who are responsible for organizing tutorials, residential schools and examinations and are able to offer advice and support for your studies
+Detected text with confidence 1.000
+  Text: Student Handbook The guide to all University procedures; it contains useful help and advice on Open University study.
+Detected text with confidence 1.000
+  Text: Study calendar A calendar of dates for your particular course, giving study weeks, transmission details and assignment cut-off dates.
+Detected text with confidence 1.000
+  Text: TMA Tutor-marked assignment – an assessed piece of work marked by your tutor.
+Detected text with confidence 1.000
+  Text: Tutor The associate lecturer who will act as your guide throughout the course; he or she will mark your assignments and run tutorials and day schools.
+Detected text with confidence 1.000
+  Text: Tutorial A regular opportunity to meet your tutor and other students at a tutorial centre.
+Detected text with confidence 1.000
+  Text: Tutorial centre The place where you meet your tutor and other students for face-to-face tuition. Tutorial centres are usually based in local colleges or schools; your Regional Centre will send you details of locations together with your timetable.
+Detected text with confidence 1.000
+  Text: Walton Hall The main site of the Open University at Milton Keynes. It is where courses are produced and much of the administration takes place.
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+Detected 29 text region(s)
+Text content preview:
+  1. A glossary of Open University terminology
+  2. Assignment Booklet A booklet that sets out the pieces of assessed work that you have to complete during the course.
+  3. Block A unified section of the course material comprising print materials, cassettes etc.
+  4. CMA A computer-marked assignment that you complete on a special form and send direct to Walton Hall for marking.
+  5. Course Guide/Study Guide A booklet that guides you through the various components of your course and shows how they fit together. It might also include some ideas about studying and study skills.
+  6. Course team The group of people who produced the course. They include academic, secretarial, design, broadcasting and editorial staff.
+  7. Credit transfer If you have successfully completed some study at higher education level you may be able to count it towards your OU qualification by transferring a number of credit points from this study.
+  8. Cut-off date The date by which your assignments have to reach your tutor (TMAs) or Walton Hall (CMAs).
+  9. Examination At the end of most courses, there is a three-hour written examination that you take at an examination centre.
+  10. Financial award There is a Financial Award Fund from which you may be given financial help if you are unable to pay your course fees yourself.
+  ... and 19 more
+

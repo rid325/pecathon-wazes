@@ -1,0 +1,128 @@
+PDF Analysis Results
+================================================================================
+File: C:\Users\Rydam\Desktop\test 1\T1.pdf
+================================================================================
+
+Using PyMuPDF for text extraction + OpenCV for layout detection
+
+Total pages: 2
+
+===== PAGE 1 =====
+Detected text with confidence 1.000
+  Text: TEST 1 TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: TEST 1
+Detected text with confidence 1.000
+  Text: Sales
+Detected text with confidence 1.000
+  Text: 1st Qtr 2nd Qtr 3rd Qtr 4th Qtr
+Detected figure with confidence 0.700
+  Chart Type: Pie Chart
+
+  === Color-Based Segment Analysis ===
+  Total segments detected: 4
+
+  Segment 1:
+    Color: Mixed (#3c5ab4)
+    Percentage: 58.9%
+    Pixels: 8150
+
+  Segment 2:
+    Color: Orange (#d2781e)
+    Percentage: 22.2%
+    Pixels: 3065
+
+  Segment 3:
+    Color: Gray (#969696)
+    Percentage: 8.9%
+    Pixels: 1233
+
+  Segment 4:
+    Color: Orange (#f0b400)
+    Percentage: 7.4%
+    Pixels: 1019
+
+  Labels: Sales, 1st Qtr, 2nd Qtr, 3rd Qtr, 4th Qtr
+
+  === Matched Breakdown ===
+    1. 1st Qtr: 58.9% (Mixed)
+    2. 2nd Qtr: 22.2% (Orange)
+    3. 3rd Qtr: 8.9% (Gray)
+    4. 4th Qtr: 7.4% (Orange)
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- figure → pie_chart
+
+Detected 21 text region(s)
+Text content preview:
+  1. TEST 1 TEST 1
+  2. TEST 1
+  3. TEST 1
+  4. TEST 1
+  5. TEST 1
+  6. TEST 1
+  7. TEST 1
+  8. TEST 1
+  9. TEST 1
+  10. TEST 1
+  ... and 11 more
+
+===== PAGE 2 =====
+
+Page Summary:
+

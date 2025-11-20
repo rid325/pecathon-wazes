@@ -1,0 +1,514 @@
+PDF Analysis Results
+================================================================================
+File: C:\Users\Rydam\Desktop\test 1\DOC-1.pdf
+================================================================================
+
+Using LayoutParser with PubLayNet model
+
+LayoutParser error: cannot import name 'builder' from 'google.protobuf.internal' (C:\Users\Rydam\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\google\protobuf\internal\__init__.py)
+Using OpenCV-based layout detection
+
+Total pages: 43
+
+===== PAGE 1 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected figure with confidence 0.700
+Detected table with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- figure → pie_chart
+- table
+
+===== PAGE 2 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected figure with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- figure → pie_chart
+
+===== PAGE 3 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected figure with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- figure → pie_chart
+
+===== PAGE 4 =====
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+
+===== PAGE 5 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+
+===== PAGE 6 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+
+===== PAGE 7 =====
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+
+===== PAGE 8 =====
+
+Page Summary:
+
+===== PAGE 9 =====
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+
+===== PAGE 10 =====
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+
+===== PAGE 11 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+
+===== PAGE 12 =====
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+
+===== PAGE 13 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+
+===== PAGE 14 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+
+===== PAGE 15 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+- text
+
+===== PAGE 16 =====
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+
+===== PAGE 17 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+
+===== PAGE 18 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+
+===== PAGE 19 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+
+===== PAGE 20 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+
+===== PAGE 21 =====
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+
+===== PAGE 22 =====
+Detected table with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- table
+- text
+
+===== PAGE 23 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+- text
+
+===== PAGE 24 =====
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+
+===== PAGE 25 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+
+===== PAGE 26 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected figure with confidence 0.700
+Detected figure with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+- figure → figure
+- figure → bar_chart
+- text
+
+===== PAGE 27 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+
+===== PAGE 28 =====
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+
+===== PAGE 29 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+- text
+
+===== PAGE 30 =====
+
+Page Summary:
+
+===== PAGE 31 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+
+===== PAGE 32 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+
+===== PAGE 33 =====
+
+Page Summary:
+
+===== PAGE 34 =====
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+
+===== PAGE 35 =====
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+
+===== PAGE 36 =====
+
+Page Summary:
+
+===== PAGE 37 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+- text
+
+===== PAGE 38 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+
+===== PAGE 39 =====
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+
+===== PAGE 40 =====
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+
+===== PAGE 41 =====
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+- text
+
+===== PAGE 42 =====
+
+Page Summary:
+
+===== PAGE 43 =====
+Detected figure with confidence 0.700
+Detected text with confidence 0.700
+
+Page Summary:
+- figure → figure
+- text
+
