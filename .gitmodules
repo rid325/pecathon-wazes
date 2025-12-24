@@ -1,0 +1,3 @@
+[submodule "bestsellers-analysis"]
+	path = bestsellers-analysis
+	url = https://github.com/arib-06/bestsellers-analysis
